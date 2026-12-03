@@ -110,7 +110,17 @@ npm run dev           # http://localhost:3000 (static + /api เหมือน 
 - [ ] ชั่วโมงแรกๆ GGG exchange มี volume น้อย → ราคาหลายตัวจะเป็น `single-source`/`warn` เป็นเรื่องปกติ; ถ้า third-party ยังไม่มีลีกใหม่ ให้เลือกลีกเองจากแถบบน
 - [ ] ตรวจว่า `/api/leagues` เลือก Conquerors of Wraeclast: บน Vercel ใช้ activity ใน GGG exchange ซึ่งชั่วโมงแรกของลีกใหม่อาจยังไม่มีข้อมูล (snapshot ออกทุกชั่วโมง) → ถ้า Auto ยังชี้ลีกเก่า ให้เลือกเองชั่วคราว
 
-## ข้อเสนอ: ส่งเข้า Google Sheet ตรง (ยังไม่ได้ทำ — รออนุมัติ)
+## 2.1: ต้นทุน · เวลา · ยอดขายจริง · Strategy · ส่งเข้า Sheet
 
-Google Apps Script web app ผูกกับ Sheet (execute as: owner, access: anyone) รับ `POST` (Content-Type `text/plain` เพื่อเลี่ยง CORS preflight) → ตรวจว่า body เป็น 11 ช่องตาม schema → `LockService` → `appendRow` เฉพาะ A–K ในแถวว่างแรก (ไม่แตะ L–N)
-ไม่มี secret ฝั่ง client: URL ของ web app เก็บใน settings ของเบราว์เซอร์แต่ละเครื่อง (ไม่อยู่ใน repo) ข้อจำกัดคือใครรู้ URL ก็เพิ่มแถวได้ → ป้องกันด้วย validation ใน script, จำกัดจำนวนแถวต่อชั่วโมง และ dedupe ด้วย session id ใน Notes
+- **บั๊ก farm.js** — กดบันทึกชุดฟาร์มแล้วดึงราคาใหม่ทุกครั้ง (มีโค้ด updateFarmPrices ซ้อนอยู่ใน submit) → ลบออก บันทึกแล้วไม่ยิง API
+- **เวลา** (หน้า map-log): ปุ่ม ⏸ Pause/▶ Resume ระหว่างแมพ · หน้าสรุปแยก wall / ในแมพ / pause / idle (เตรียมแมพ ขายของ)
+- **ตาย / แมพล้มเหลว** บันทึกรายแมพในหน้า map-log → TSV คอลัมน์ J รวมให้อัตโนมัติ
+- **ต้นทุน + opportunity cost** (หน้าสรุป): waystone ต่อแมพ + tablet (ราคา ÷ จำนวนครั้งที่ใช้) + ต้นทุนอื่น → Net, Div/ชม. (wall และในแมพ), ROI, เทียบ baseline div/ชม. ที่ตั้งเอง
+- **ยอดขายจริง**: บันทึกการขาย (รวมทั้งล็อตเป็น Divine) → TSV ใส่ H = ขายจริง, I = ที่เหลือตามราคาตลาด และแสดง % ที่ขายได้เทียบราคาประเมิน
+- **สภาพคล่อง**: ทุกราคามี `price.liquidity` จาก volume ใน GGG exchange (liquid ×1 · ok ×0.95 · thin ×0.85 · illiquid ×0.7 · ไม่มีข้อมูล ×0.85) ใช้คำนวณ "ยังไม่ขาย × สภาพคล่อง" — ราคาหลัก `divine` ไม่เปลี่ยน
+- **เปรียบเทียบ Strategy**: ทุก session, หน่วย = 1 แมพ, ค่าเฉลี่ย + 95% CI (Student t) ของ div/แมพ และ div/ชม. ในแมพ · ต้องมี ≥ 10 แมพ · บอกว่า "แย่กว่าอันดับ 1 จริง" เฉพาะเมื่อ CI ไม่ซ้อนกัน
+- **Export ราคา → Price History** (ใน "ราคา ⓘ"): A–F (เวลา UTC, ลีก, ไอเทม, ninja, scout, GGG) — G Spread / H Agreed เป็นสูตรของ Sheet
+- **ส่งเข้า Sheet ตรง** ผ่าน Apps Script web app ของเจ้าของ Sheet — ดู [apps-script/README.md](apps-script/README.md) · ไม่มี secret ใน repo/เว็บ, URL เก็บในเบราว์เซอร์, เขียนเฉพาะ A–K / A–F, กันซ้ำด้วย id, จำกัด 500 แถว/ชม.
+- **Security headers** (`vercel.json`): CSP (script เฉพาะไฟล์ของเว็บ, connect เฉพาะเว็บเอง + Apps Script), nosniff, X-Frame-Options DENY, Referrer-Policy, Permissions-Policy · `npm run dev` ส่ง header ชุดเดียวกัน
+
+ข้อมูลใหม่ทั้งหมดเป็นฟิลด์เพิ่มใน object เดิม (`map.pauses`, `map.deaths`, `map.failed`, `map.activeMs`, `session.economics`, `session.sales`) และ settings — ไม่เปลี่ยนชื่อ key หรือ format เดิม ไม่ต้อง migration

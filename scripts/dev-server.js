@@ -10,7 +10,11 @@ const ROOT = path.resolve(__dirname, '..');
 const PORT = Number(process.argv[2] || process.env.PORT || 3000);
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 
+// Same security headers as production (vercel.json), so CSP problems show up locally too.
+const HEADERS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8')).headers.flatMap(h => h.headers); } catch { return []; } })();
+
 http.createServer(async (req, res) => {
+  for (const h of HEADERS) res.setHeader(h.key, h.value);
   const url = new URL(req.url, 'http://localhost');
   const api = url.pathname.match(/^\/api\/([a-z0-9-]+)$/);
   if (api) {
