@@ -158,3 +158,25 @@ test('buildCache works with GGG missing (day-one fallback)', () => {
   close(cache.rates.chaosPerDivine, 12.5);
   close(cache.rates.exaltedPerDivine, 400);
 });
+
+test('mergeNames: official names win, scout fills ids missing from the game files', () => {
+  const NEW = 'Metadata/Items/Currency/CurrencyNewIn1_0';
+  const { names, filled } = P.mergeNames(
+    { [D]: 'Divine Orb' },
+    { [D]: 'Divine Orb (scout spelling)', [NEW]: 'Orb of Conquest', bad: '' },
+  );
+  assert.equal(names[D], 'Divine Orb');
+  assert.equal(names[NEW], 'Orb of Conquest');
+  assert.deepEqual(filled, [NEW]);
+  assert.equal(names.bad, undefined);
+  assert.deepEqual(P.mergeNames(null, null), { names: {}, filled: [] });
+});
+
+test('buildCache prices a launch-day currency through a scout-filled name', () => {
+  const NEW = 'Metadata/Items/Currency/CurrencyNewIn1_0';
+  const ggg = P.gggPrices([[E, D, 4000, 10, 1], [NEW, D, 100, 5, 1]]);
+  const { names } = P.mergeNames({ [D]: 'Divine Orb', [E]: 'Exalted Orb' }, { [NEW]: 'Orb of Conquest' });
+  const cache = P.buildCache({ league: 'Conquerors of Wraeclast', catalog: [{ name: 'Orb of Conquest', category: 'currency' }], ggg, gggNames: names, ninja: null, scout: { fetchedAt: 's', prices: { 'Orb of Conquest': 0.05 } } });
+  assert.equal(cache.items['Orb of Conquest'].price.source, 'ggg');
+  close(cache.items['Orb of Conquest'].divine, 0.05);
+});

@@ -76,6 +76,16 @@ npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอ
 - `data/tablet-diff.json` — ส่วนที่ `tablet-catalog.js` ต่างจากไฟล์เกม (0.5.5.10: ต่างเฉพาะ common/Abyss/Temple บางบรรทัด)
 - `data/tablet-trade-stats.generated.json` — template → trade2 stat id (ดึงจาก pathofexile.com ตอนรัน pipeline บนเครื่องตัวเอง เพราะ Vercel โดนบล็อก) ไม่ทับ id เดิมด้วยการ match แบบหลวม
 
+### อัปเดตตัวเองเมื่อแพทช์ออก
+
+1. **GitHub Action `Update game data`** (`.github/workflows/update-game-data.yml`) — ทุก 6 ชม. รัน pipeline + test ถ้าไฟล์เกมของ repoe-fork เปลี่ยน จะเปิด/อัปเดต PR จาก branch `data/game-data-update` → Vercel สร้าง preview ให้ **ไม่ merge อัตโนมัติ** (ตรวจ preview แล้ว merge เอง)
+   - schedule ทำงานเฉพาะเมื่อไฟล์ workflow อยู่บน branch หลัก (`main`) — กด Run workflow เองได้ที่แท็บ Actions
+   - ต้องเปิด Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests"
+   - trade2 stats ไม่อัปเดตจาก GitHub runner (pathofexile.com บล็อก IP datacenter) — ขั้นนั้นถูกข้ามโดยไม่ทำให้ workflow ล้ม
+   - `tablet-catalog.js` ไม่ถูกแก้อัตโนมัติ: PR จะสรุปส่วนที่ต่างจาก `data/tablet-diff.json` ให้ตรวจด้วยคน
+2. **Fallback ตอนรันไทม์** — ถ้า GGG exchange มี Metadata id ที่ `data/exchange-items.json` ยังไม่รู้จัก (เช่น currency ใหม่วันเปิด 1.0 ก่อน PR ข้างบนถูก merge) จะใช้ชื่อจาก `BaseItemTypeId` ของ POE2 Scout แทน (ชื่อจากไฟล์เกมชนะเสมอ) และขึ้นคำเตือนใน "ราคา ⓘ"
+3. **Workflow `Test`** — รัน `npm test` ทุก push/PR และแจ้ง (ไม่ fail) ถ้า data/ เก่ากว่าไฟล์เกม
+
 ## Dev
 
 ```
@@ -88,7 +98,7 @@ npm run dev           # http://localhost:3000 (static + /api เหมือน 
 ## TODO สำหรับ 1.0 (Conquerors of Wraeclast, 11 ธ.ค. 2026 PST)
 
 รอ patch notes / ไฟล์เกม 1.0:
-- [ ] `npm run data:update` หลัง repoe-fork export 1.0 → ตรวจ `data/tablet-diff.json` แล้วอัปเดต `tablet-catalog.js` (ชนิด tablet ใหม่/ที่ถูกลบ, ช่วงค่า mod, unique tablet) และ bump `checkedAt` + `datasets.tabletCatalog` ใน `data/game-data.json`
+- [ ] merge PR "ข้อมูลเกม 1.x" ที่ Action เปิดให้ (หรือรัน `npm run data:update` เอง) หลัง repoe-fork export 1.0 → ตรวจ `data/tablet-diff.json` แล้วอัปเดต `tablet-catalog.js` (ชนิด tablet ใหม่/ที่ถูกลบ, ช่วงค่า mod, unique tablet) และ bump `checkedAt` + `datasets.tabletCatalog` ใน `data/game-data.json`
 - [ ] `contentDrops.json`: ตรวจทุก content (Ritual, Breach, Delirium, Expedition, Abyss, Essence, Strongboxes, Azmeri Spirits, Rogue Exiles, Overseer, Irradiated, Temple) ว่ายังมีใน 1.0 ไหม, หมวดราคา (`scoutCategory`) และ unique/omen ที่เกี่ยวข้อง (`uniqueItems`, `extraItems`, `tabletItems` เช่น "Unforeseen Consequences" ที่ใช้ได้ 1 ครั้ง) แล้วตั้ง `needs1_0Review: false`
 - [ ] `farm-core.js` `contents` / `types` และ `app.js` `CONTENT` ให้ตรงกับรายการ 1.0
 - [ ] `currency-units.js`: รายการ currency ที่แสดงเป็น Divine (Mirror, Hinekora's Lock, Perfect …) — ตรวจกับเรท 1.0

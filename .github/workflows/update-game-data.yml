@@ -1,0 +1,73 @@
+# Checks repoe-fork/poe2 (extracted game files) every 6 hours. When the game data changed
+# (e.g. PoE2 1.0 patch), regenerates data/*.json and opens a pull request.
+# The PR gets a Vercel preview. It is NEVER merged automatically: review the preview, then merge.
+#
+# One-time repo setting: Settings -> Actions -> General -> Workflow permissions ->
+#   "Allow GitHub Actions to create and approve pull requests".
+name: Update game data
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-game-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Regenerate data/ from repoe-fork
+        id: data
+        run: |
+          node scripts/update-game-data.mjs
+          echo "version=$(node -p "require('./data/game-data.json').gameVersion")" >> "$GITHUB_OUTPUT"
+          {
+            echo 'diff<<EOF_DIFF'
+            node -e "const d=require('./data/tablet-diff.json');for(const [t,v] of Object.entries({common:d.common,...d.types}))if(v.onlyInApp.length||v.onlyInGame.length)console.log('- '+t+': เฉพาะในแอป '+v.onlyInApp.length+', เฉพาะในเกม '+v.onlyInGame.length)"
+            echo 'EOF_DIFF'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Tests still pass with the new data
+        run: npm test
+
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/game-data-update
+          base: ${{ github.event.repository.default_branch }}
+          commit-message: "data: game data ${{ steps.data.outputs.version }} from repoe-fork"
+          title: "ข้อมูลเกม ${{ steps.data.outputs.version }} (อัปเดตอัตโนมัติ)"
+          labels: game-data
+          delete-branch: true
+          body: |
+            สร้างโดย workflow `Update game data` จาก [repoe-fork/poe2](https://github.com/repoe-fork/poe2)
+
+            **เวอร์ชันเกม:** `${{ steps.data.outputs.version }}`
+
+            ไฟล์ที่อัปเดตอัตโนมัติ: `data/exchange-items.json` (ชื่อ currency/exchange), `data/tablet-mods.generated.json`, `data/tablet-diff.json`, `data/game-data.json`
+
+            **Tablet ที่ต่างจาก `tablet-catalog.js` (ต้องตรวจด้วยคน):**
+            ${{ steps.data.outputs.diff || '- ไม่มี' }}
+
+            ก่อน merge:
+            - [ ] เปิด Vercel preview ของ PR นี้ เช็คราคา/ชื่อ currency และ badge เวอร์ชันข้อมูล
+            - [ ] ถ้า tablet ต่าง: แก้ `tablet-catalog.js` ตาม `data/tablet-diff.json` (ทำมือ ไม่ auto)
+            - [ ] trade2 stats ไม่อัปเดตจาก GitHub (pathofexile.com บล็อก IP datacenter) — รัน `npm run data:update` บนเครื่องบ้านถ้าต้องการ
+
+            PR นี้ไม่ merge อัตโนมัติ
+
+            🤖 Generated with [Claude Code](https://claude.com/claude-code)
