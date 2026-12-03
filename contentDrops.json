@@ -125,101 +125,58 @@
     "Temple": []
   },
   "tabletItems": [
-    { "type": "Wraeclast Besieged", "name": "Wraeclast Besieged Breach Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Clear Skies", "name": "Clear Skies Delirium Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Freedom of Faith", "name": "Freedom of Faith Ritual Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "The Grand Project", "name": "The Grand Project Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Visions of Paradise", "name": "Visions of Paradise Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Mastered Domain", "name": "Mastered Domain Irradiated Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Season of the Hunt", "name": "Season of the Hunt Overseer Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Cruel Hegemony", "name": "Cruel Hegemony Overseer Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
-    { "type": "Unforeseen Consequences", "name": "Unforeseen Consequences Abyss Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 1 }
-  ],  "uniqueItems": {
-    "Ritual": [
-      {
-        "name": "Mageblood",
-        "scoutCategory": "accessory"
-      },
-      {
-        "name": "Headhunter",
-        "scoutCategory": "accessory"
-      }
-    ],
-    "Abyss": [
-      {
-        "name": "Darkness Enthroned",
-        "scoutCategory": "accessory"
-      },
-      {
-        "name": "Grip of Kulemak",
-        "scoutCategory": "accessory"
-      },
-      {
-        "name": "Heart of the Well",
-        "scoutCategory": "jewel"
-      },
-      {
-        "name": "The Unborn Lich",
-        "scoutCategory": "weapon"
-      },
-      {
-        "name": "Undying Hate",
-        "scoutCategory": "jewel"
-      }
-    ]
-  },
+    {
+      "type": "Wraeclast Besieged",
+      "name": "Wraeclast Besieged Breach Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Clear Skies",
+      "name": "Clear Skies Delirium Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Freedom of Faith",
+      "name": "Freedom of Faith Ritual Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "The Grand Project",
+      "name": "The Grand Project Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Visions of Paradise",
+      "name": "Visions of Paradise Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Mastered Domain",
+      "name": "Mastered Domain Irradiated Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Season of the Hunt",
+      "name": "Season of the Hunt Overseer Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Cruel Hegemony",
+      "name": "Cruel Hegemony Overseer Precursor Tablet",
+      "scoutCategory": "map"
+    },
+    {
+      "type": "Unforeseen Consequences",
+      "name": "Unforeseen Consequences Abyss Precursor Tablet",
+      "scoutCategory": "map"
+    }
+  ],
+  "uniqueItems": {},
   "minimumContentChaos": 10,
-  "extraItems": {
-    "Abyss": [
-      {
-        "name": "Kulemak's Invitation",
-        "type": "exchange",
-        "scoutCategory": "fragments"
-      },
-      {
-        "name": "Omen of Abyssal Echoes",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of the Sovereign",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of the Liege",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of the Blackblooded",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of Putrefaction",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of Light",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of Sinistral Necromancy",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      },
-      {
-        "name": "Omen of Dextral Necromancy",
-        "type": "exchange",
-        "scoutCategory": "ritual"
-      }
-    ]
-  },
+  "extraItems": {},
   "contentSources": {
     "Abyss": "https://poe2db.tw/us/Abyss#AbyssItem",
     "default": "https://poe2db.tw/us/"
-  }
+  },
+  "overrideNote": "Manual overrides on top of data/content-items.generated.json + data/tablet-stats.generated.json (lib/content-data.js). Entries here win by name/type. Only add an item with a source link."
 }

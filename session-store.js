@@ -35,7 +35,7 @@
  async function refreshPrices(){if(root.PriceSources&&root.PriceEngine&&root.ExileSettings){const data=await root.PriceSources.refresh();write(PRICES,data);return data}return legacyRefreshPrices()}
  async function legacyRefreshPrices(){
   const getJson=async(path,params={})=>{const url=new URL(API,location.href);url.searchParams.set('path',path);for(const [key,value]of Object.entries(params))if(value!==undefined&&value!=='')url.searchParams.set(key,String(value));const response=await fetch(url.toString(),{headers:{Accept:'application/json'}});if(!response.ok)throw Error('POE2 Scout HTTP '+response.status+' at '+url.pathname);return response.json()};
-  const config=await fetch('contentDrops.json').then(r=>{if(!r.ok)throw Error('contentDrops.json unavailable');return r.json()});
+  const config=globalThis.ExileContentData?await ExileContentData.load():await fetch('contentDrops.json').then(r=>{if(!r.ok)throw Error('contentDrops.json unavailable');return r.json()});
   const {realm,league}=await resolveScoutLeague();
   if(!league?.Value||!(Number(league.DivinePrice)>0))throw Error('ไม่พบ League หรือเรท Divine ของ PoE2 Scout');
   const data={provider:'POE2 Scout',league:league.ShortName,leagueName:league.Value,fetchedAt:new Date().toISOString(),items:{},rates:{exaltedPerDivine:Number(league.DivinePrice)}};

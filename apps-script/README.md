@@ -5,7 +5,8 @@
 ## ติดตั้งครั้งเดียว (ประมาณ 3 นาที)
 
 1. เปิด Sheet "PoE2 Farm Strategy Data" → **Extensions → Apps Script**
-2. ลบโค้ดเดิมใน `Code.gs` แล้ววางเนื้อหาจาก [`Code.gs`](Code.gs) ทั้งไฟล์ → กด Save
+   - ถ้าเปิดไม่ได้ ("ไม่สามารถเปิดไฟล์ได้" มักเกิดตอน login Google หลายบัญชี): ไปที่ script.google.com ด้วยบัญชีเจ้าของ Sheet → New project แบบ standalone แล้วในขั้น 2 ใส่ ID ของ Sheet (ส่วนกลางของ URL `/spreadsheets/d/<ID>/edit`) ใน `var SHEET_ID = '...'`
+2. ลบโค้ดเดิมใน `Code.gs` แล้ววางเนื้อหาจาก [`Code.gs`](Code.gs) ทั้งไฟล์ → กด Save (สคริปต์ที่ผูกกับ Sheet ปล่อย `SHEET_ID` ว่างไว้ได้)
 3. **Deploy → New deployment** → ไอคอนเฟือง เลือก **Web app**
    - Execute as: **Me**
    - Who has access: **Anyone**

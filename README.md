@@ -66,7 +66,7 @@ L (Net) / M (Div per hour) / N (ROI) เป็น `ARRAYFORMULA` ในแถว
 ## Game data pipeline
 
 ```
-npm run data:update   # ดึง repoe-fork/poe2 (ไฟล์เกมที่ extract แล้ว) → data/*.json
+npm run data:update   # update-game-data.mjs (repoe-fork) แล้ว update-content-data.mjs (poe2db + POE2 Scout + poe.ninja) → data/*
 npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอร์ชันเกมล่าสุด
 ```
 
@@ -75,6 +75,15 @@ npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอ
 - `data/tablet-mods.generated.json` — mod ของ Precursor Tablet จากไฟล์เกม (รูปแบบเดียวกับ `TABLET_CATALOG`)
 - `data/tablet-diff.json` — ส่วนที่ `tablet-catalog.js` ต่างจากไฟล์เกม (0.5.5.10: ต่างเฉพาะ common/Abyss/Temple บางบรรทัด)
 - `data/tablet-trade-stats.generated.json` — template → trade2 stat id (ดึงจาก pathofexile.com ตอนรัน pipeline บนเครื่องตัวเอง เพราะ Vercel โดนบล็อก) ไม่ทับ id เดิมด้วยการ match แบบหลวม
+- `data/content-items.generated.json` — ไอเทมแต่ละตัวดรอปจาก content ไหน (`contents[C].items`) + ข้อมูลราคาต่อไอเทม (`scoutCategory`, `scoutApiId`, `ninjaType`, `metadataId`, `kind`) และ `dropSources[].confidence`: **high** = poe2db บอกว่าดรอปจาก content นั้น (หรือรายการ poe2db + หมวดเทรดตรงกัน), **medium** = รู้แค่จากหมวดเทรด → เว็บขึ้นป้าย "ยังไม่ยืนยันแหล่งดรอป"
+- `data/tablet-stats.generated.json` (+ `.js` สำหรับโหลดในหน้า) — tablet base (uses, implicit), mod prefix/suffix/unique พร้อม `appliesTo` / ช่วงค่า, unique tablet พร้อม "N uses remaining"
+- `data/content-diff.json` — สิ่งที่เปลี่ยนจากรอบก่อน (ใช้สรุปใน PR)
+
+เว็บอ่านข้อมูลยังไง:
+- `lib/content-data.js` รวม generated เข้ากับ `contentDrops.json` เป็น config รูปแบบเดิม (`contentTypes` / `extraItems` / `uniqueItems` / `tabletItems`) ให้หน้า farm / map-log / price-sources ใช้ — **`contentDrops.json` = override ด้วยมือ** (ชนะตามชื่อ/ชนิด) ใส่เฉพาะของที่มีลิงก์ยืนยัน ถ้าไฟล์ generated โหลดไม่ได้ เว็บยังทำงานจาก `contentDrops.json` อย่างเดียว
+- `lib/tablet-stats.js` เติม mod จากไฟล์เกมที่ `tablet-catalog.js` ยังไม่มีเข้า planner (เพิ่มอย่างเดียว ไม่ลบ/ไม่ทับรายการที่ตรวจด้วยมือ และเคารพ `excluded`)
+- หมวดเทรดของ Scout ที่ไม่ตรง content ไหนเลยจะขึ้นใน `unmatchedCategories` = สัญญาณ mechanic ใหม่ → เพิ่มชื่อใน `EXTRA_CONTENTS` (หรือ `P2DB_ALIAS`) ใน `scripts/update-content-data.mjs`
+- แหล่งไหนล่ม = ใช้ข้อมูลรอบก่อนต่อ + ธง `stale`; ไฟล์ถูกเขียนเฉพาะตอนข้อมูลเปลี่ยนจริง
 
 ### อัปเดตตัวเองเมื่อแพทช์ออก
 
@@ -83,6 +92,7 @@ npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอ
    - ต้องเปิด Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests"
    - trade2 stats ไม่อัปเดตจาก GitHub runner (pathofexile.com บล็อก IP datacenter) — ขั้นนั้นถูกข้ามโดยไม่ทำให้ workflow ล้ม
    - `tablet-catalog.js` ไม่ถูกแก้อัตโนมัติ: PR จะสรุปส่วนที่ต่างจาก `data/tablet-diff.json` ให้ตรวจด้วยคน
+   - PR body สรุป content / ไอเทม / tablet ที่เปลี่ยน (`scripts/content-pr-summary.mjs`) ถ้า poe2db บล็อก runner (Cloudflare) จะไม่ล้ม แต่ขึ้น stale / HTTP 403 และบอกให้รัน `npm run data:update` บนเครื่องบ้านแล้ว push เข้า branch ของ PR
 2. **Fallback ตอนรันไทม์** — ถ้า GGG exchange มี Metadata id ที่ `data/exchange-items.json` ยังไม่รู้จัก (เช่น currency ใหม่วันเปิด 1.0 ก่อน PR ข้างบนถูก merge) จะใช้ชื่อจาก `BaseItemTypeId` ของ POE2 Scout แทน (ชื่อจากไฟล์เกมชนะเสมอ) และขึ้นคำเตือนใน "ราคา ⓘ"
 3. **Workflow `Test`** — รัน `npm test` ทุก push/PR และแจ้ง (ไม่ fail) ถ้า data/ เก่ากว่าไฟล์เกม
 
@@ -99,7 +109,7 @@ npm run dev           # http://localhost:3000 (static + /api เหมือน 
 
 รอ patch notes / ไฟล์เกม 1.0:
 - [ ] merge PR "ข้อมูลเกม 1.x" ที่ Action เปิดให้ (หรือรัน `npm run data:update` เอง) หลัง repoe-fork export 1.0 → ตรวจ `data/tablet-diff.json` แล้วอัปเดต `tablet-catalog.js` (ชนิด tablet ใหม่/ที่ถูกลบ, ช่วงค่า mod, unique tablet) และ bump `checkedAt` + `datasets.tabletCatalog` ใน `data/game-data.json`
-- [ ] `contentDrops.json`: ตรวจทุก content (Ritual, Breach, Delirium, Expedition, Abyss, Essence, Strongboxes, Azmeri Spirits, Rogue Exiles, Overseer, Irradiated, Temple) ว่ายังมีใน 1.0 ไหม, หมวดราคา (`scoutCategory`) และ unique/omen ที่เกี่ยวข้อง (`uniqueItems`, `extraItems`, `tabletItems` เช่น "Unforeseen Consequences" ที่ใช้ได้ 1 ครั้ง) แล้วตั้ง `needs1_0Review: false`
+- [x] ~~`contentDrops.json` ตรวจทุก content ด้วยมือ~~ → ส่วนใหญ่ทำแทนแล้วด้วย `data/content-items.generated.json` (รัน `npm run data:update` หลัง 1.0 แล้วดู PR) เหลือตรวจ: ไอเทมป้าย "ยังไม่ยืนยันแหล่งดรอป", `unmatchedCategories`, content ที่ไม่มี tablet/การ์ดบน poe2db (Strongboxes, Azmeri, Rogue Exiles, Shrine) และ `contentTypes` ใน `contentDrops.json`
 - [ ] `farm-core.js` `contents` / `types` และ `app.js` `CONTENT` ให้ตรงกับรายการ 1.0
 - [ ] `currency-units.js`: รายการ currency ที่แสดงเป็น Divine (Mirror, Hinekora's Lock, Perfect …) — ตรวจกับเรท 1.0
 - [ ] Metadata id ของ Divine/Exalted/Chaos ใน `lib/price-engine.js` (คาดว่าไม่เปลี่ยน แต่ต้องยืนยันกับ exchange ชั่วโมงแรกของลีก)

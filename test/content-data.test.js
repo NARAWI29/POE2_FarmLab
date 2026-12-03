@@ -43,3 +43,64 @@ test('pipeline helpers: confidence rules, unchanged check, parseP2db', async () 
   assert.equal(typeof m.parseP2db, 'function');
   assert.doesNotThrow(() => m.parseP2db('<html><body></body></html>'));
 });
+
+test('load(): generated files are optional, contentDrops.json is required', async () => {
+  const manual = require('../contentDrops.json');
+  const ok = body => Promise.resolve({ ok: true, json: () => Promise.resolve(body) });
+  const miss = () => Promise.resolve({ ok: false, status: 404 });
+  D.reset();
+  const onlyManual = await D.load(url => (url === 'contentDrops.json' ? ok(manual) : miss()));
+  assert.ok(onlyManual.tabletItems.length === manual.tabletItems.length && onlyManual.currency.length);
+  D.reset();
+  const full = await D.load(url => (url === 'contentDrops.json' ? ok(manual) : url.includes('content-items') ? ok(gen) : ok(tab)));
+  assert.equal(full.tabletItems.find(t => t.type === 'The Grand Project').usesPerTablet, 1);
+  assert.ok(full.extraItems.Abyss.length > 0);
+  D.reset();
+  await assert.rejects(D.load(() => miss()));
+  D.reset();
+});
+
+test('contentDrops.json has no unsourced Ritual uniques and no hard-coded tablet uses', () => {
+  const manual = require('../contentDrops.json');
+  assert.ok(!JSON.stringify(manual).includes('Mageblood'));
+  assert.ok(manual.tabletItems.every(t => t.usesPerTablet === undefined));
+});
+
+test('tablet stats augment the catalog without duplicating hand-checked mods', () => {
+  const T = require('../lib/tablet-stats.js');
+  const catalog = { common: [{ text: '(8—12)% increased Rarity of Items found in Map' }], types: { Abyss: { mods: [] }, 'Unforeseen Consequences': { mods: [] } }, excluded: [] };
+  const stats = { mods: {
+    prefix: [{ gameId: 'a', text: '(8-12)% increased Rarity of Items found in Map', appliesTo: ['All'] }, { gameId: 'b', text: '(25-35)% increased Gold found in Map', appliesTo: ['All'] }],
+    suffix: [{ gameId: 'c', text: 'Map has (20-40)% chance to contain four additional Abysses', appliesTo: ['Abyss'] }, { gameId: 'd', text: 'x', appliesTo: [] }],
+  }, uniqueTablets: [{ name: 'Unforeseen Consequences', implicit: ['Adds Abysses to a Map / 1 uses remaining'] }] };
+  assert.equal(T.augment(catalog, stats).added, 2);
+  const gold = catalog.common.find(m => m.id === 'gen-b');
+  assert.deepEqual([gold.min, gold.max, gold.unit, gold.template, gold.side], [25, 35, '%', '{value}% increased Gold found in Map', 'Prefix']);
+  assert.equal(catalog.types.Abyss.mods[0].side, 'Suffix');
+  assert.equal(catalog.types['Unforeseen Consequences'].usesPerTablet, 1);
+  assert.equal(T.augment(catalog, stats).added, 0);
+});
+
+test('PR summary lists changes and warns when poe2db looks blocked', async () => {
+  const s = await import('../scripts/content-pr-summary.mjs');
+  const text = s.summarize({ from: '0.5', to: '1.0', contents: { added: ['Heist'], removed: [] }, items: { added: [], removed: [], moved: [{ name: 'X', from: 'Ritual', to: 'Abyss' }] }, tablets: {} },
+    { stale: [], missingPages: ['Breach: https://poe2db.tw/us/Breach -> HTTP 403'], unmatchedCategories: ['newthing'] });
+  assert.match(text, /Heist/); assert.match(text, /X: Ritual → Abyss/); assert.match(text, /newthing/); assert.match(text, /npm run data:update/);
+  assert.doesNotMatch(s.summarize({ contents: {}, items: {}, tablets: {} }, { stale: [], missingPages: [] }), /data:update/);
+});
+
+test('parseP2db reads item and unique cards from poe2db HTML', async () => {
+  const { parseP2db } = await import('../scripts/update-content-data.mjs');
+  const html = '<div id="AbyssItem" class="tab-pane fade"><h5 class="card-header">Abyss Item /2</h5>'
+    + '<div class="col"><div class="flex-grow-1 ms-2"><a href="/us/Omen_of_Light">Omen of Light</a></div></div>'
+    + '<div class="col"><div class="flex-grow-1 ms-2"><div><a href="/us/X">Kulemak&#039;s Invitation</a></div></div></div>'
+    + '<div id="AbyssUnique" class="tab-pane fade"><h5 class="card-header">Abyss Unique</h5>'
+    + '<div class="col"><span class="uniqueName">Unforeseen Consequences</span><span class="uniqueTypeLine">Abyss Tablet</span>'
+    + '<div class="implicitMod">Adds Abysses to a Map</div><div class="implicitMod">1 uses remaining</div><div class="explicitMod">Map has 1 additional Abyss</div></div>'
+    + '<div id="markContent"></div>';
+  const cards = parseP2db(html);
+  assert.equal(cards.length, 2);
+  assert.deepEqual([cards[0].header, cards[0].counted, cards[0].items.map(i => i.name)], ['Abyss Item', true, ['Omen of Light', "Kulemak's Invitation"]]);
+  const u = cards[1].items[0];
+  assert.deepEqual([cards[1].header, u.name, u.typeLine, u.implicit.length, u.explicit[0]], ['Abyss Unique', 'Unforeseen Consequences', 'Abyss Tablet', 2, 'Map has 1 additional Abyss']);
+});
