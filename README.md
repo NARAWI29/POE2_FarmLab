@@ -1,0 +1,103 @@
+# Exile Farm Lab — PoE2 farming profit tracker
+
+เว็บวัดกำไรจากการฟาร์มจริงใน Path of Exile 2 (Net, Div/hour, ROI) — static site บน Vercel + serverless proxy ใน `/api`
+
+- `planner.html` — Waystone / Precursor Tablet planner + เริ่ม farming session
+- `map-log.html` — บันทึกดรอปทีละแมพ (ราคา snapshot ตอนจบแมพ)
+- `session-summary.html` — สรุป session, export JSON/CSV, **Copy TSV → Google Sheet**
+- `farm.html` — farm loot batches (ทดลองหลายแมพเป็นชุด), ต้นทุน tablet, Net
+- `index.html` → redirect ไป planner
+
+Source เดิมหายไป ไฟล์ทั้งหมดใน commit แรก (branch `import/live-snapshot`) ดึงมาแบบ byte-for-byte จาก https://exile-farm-lab.vercel.app เมื่อ 2026-12-03 (รวม `map-log.*`, `session-summary.*`, `content-loader.js`, `currency-units.js` ที่โค้ดอ้างถึงแต่ไม่อยู่ในรายการเดิม) ส่วน `/api/poe2scout` เขียนใหม่ให้พฤติกรรมเหมือนเดิม
+
+## ราคา (2.0)
+
+| ลำดับ | แหล่ง | ใช้ทำอะไร |
+|---|---|---|
+| 1 | **GGG Currency Exchange** (official) `web.poecdn.com/api/currency-exchange/poe2/<hour>` | ราคาหลักของ currency ที่มีในตลาด |
+| 2 | poe.ninja `exchange/current/overview`, `stash/current/item/overview` (unique) | ตัวเทียบ / ค่ากลางของ unique |
+| 3 | POE2 Scout `Currencies|Uniques/ByCategory` | ตัวเทียบ / ค่ากลาง / รายชื่อไอเทมตามหมวด content |
+
+กฎ (`lib/price-engine.js`, ทดสอบใน `test/price-engine.test.js`):
+
+1. GGG: รวม volume ของ **6 ชั่วโมงล่าสุด** (ตั้งได้ `gggHours`) ราคา X = Divine ที่เทรด / X ที่เทรด ถ้ามีทั้งตลาด X/Div และ X/Ex ให้ถ่วงน้ำหนักด้วย volume ที่ตีเป็น Divine ถ้าสองเส้นทางต่างกันเกิน 2 เท่า ใช้เส้นทางที่ volume มากกว่า (ตลาดรายชั่วโมงที่บางถูกปั่นได้ เช่น Regal/Ex เคยต่างจาก Regal/Div 4 เท่า)
+2. มีราคา GGG และ volume ≥ 2 div → **ใช้ GGG** เทียบ ninja และ scout: ต่างไม่เกิน 10% = `ok`, เกิน = `warn` (ยังใช้ GGG)
+3. ไม่มีใน exchange (unique, tablet) หรือ GGG volume ต่ำ → **ค่ากลางของ ninja กับ scout** (ต่างกันเกิน 10% = `warn`), มีแหล่งเดียว = `single-source`
+4. ทุกราคาเก็บ `price.sources`, `price.spread`, `price.status`, เวลาดึงของแต่ละแหล่ง — ดูได้จากปุ่ม **ราคา ⓘ** และ badge ข้างชื่อไอเทมในหน้า map log
+
+ตัวอย่างจริง 2026-12-03 (Forbidden Rites): Regal Orb GGG 0.00771 / ninja 0.00770 / scout 0.00462 div → ใช้ GGG, เตือน scout −40%
+
+Cache ยังอยู่ใน key `exile-farm-price-cache-v1` รูปแบบเดิมทุก field (`items[name].{exalted,divine,chaos,category,kind,quantity}`, `rates.{exaltedPerDivine,chaosPerDivine}`) และเพิ่ม field ใหม่ (`schema: 2`, `sources`, `warnings`, `items[].price`) โค้ดเดิมจึงอ่านได้ไม่ต้องแก้
+
+## ลีก
+
+`/api/leagues`: รายชื่อ official จาก `pathofexile.com/api/trade2/data/leagues` → ตัด Standard / HC / SSF / Ruthless / private league → เรียงตามจำนวนตลาดที่มีการเทรดใน GGG exchange ชั่วโมงล่าสุด → ถ้า official ล่มใช้ POE2 Scout `IsCurrent` สำรอง
+แถบบนทุกหน้ามีตัวเลือก **Auto / ลีกที่พบ / พิมพ์ชื่อเอง** (วันเปิดลีกถ้า third-party ยังไม่รู้จักลีกใหม่ ให้เลือกเอง)
+
+## API (Vercel functions)
+
+| Endpoint | Upstream | Cache (CDN) |
+|---|---|---|
+| `/api/poe2scout?path=…` | api.poe2scout.com (allowlist: `Realms`, `poe2/Leagues`, `poe2/Leagues/<l>/Items/Categories`, `poe2/Leagues/<l>/(Currencies|Uniques)/ByCategory`) | 1 ชม. leagues / 10 นาที prices |
+| `/api/ggg-exchange?league=&hours=` | web.poecdn.com currency exchange (รวม N ชั่วโมง กรองเฉพาะลีก) | 15 นาที |
+| `/api/ninja?league=&type=` | poe.ninja (allowlist type) | 10 นาที |
+| `/api/leagues` | trade2 leagues + exchange activity + scout | 1 ชม. |
+| `/api/trade-stats` | trade2 data/stats (explicit) — `tablet-trade-stats.js` เป็น fallback | 1 วัน |
+
+ตั้ง `UPSTREAM_USER_AGENT` ใน Vercel env ได้ถ้าอยากใส่ contact ตามแนวทางของ GGG (ค่า default ไม่มีข้อมูลส่วนตัว)
+
+## ข้อมูลใน localStorage
+
+`exile-farm-session-v2`, `exile-farm-session-history-v1`, `exile-farm-price-cache-v1`, `exile-map-saved`, `exile-map-draft`, `exile-farm-batches-v1`, `exile-farm-draft-v1`, `exile-farm-map-drops-<mapId>` (ร่างดรอปของแมพที่กำลังทำ) — **ห้ามเปลี่ยนชื่อหรือ format**
+key ใหม่: `exile-farm-settings-v1` (ลีก, เตือน backup, คอลัมน์ TSV), `exile-farm-schema` (ระดับ migration)
+
+- Migration: `lib/migrate.js` — idempotent, เพิ่ม field อย่างเดียว ไม่ลบ/ไม่เปลี่ยนชื่อ key
+- Backup: ปุ่ม **⬇ Backup / ⬆ Restore** ทุกหน้า ครอบทุก key ข้างบนแบบ raw string (กู้ได้แม้ข้อมูลบาง key เสีย) import ได้ทั้งไฟล์ใหม่, ไฟล์ backup เดิมของ farm.html (`exile-farm-backup` v1 / `exile-farm-recovery`) และไฟล์ session JSON จาก session summary ก่อน import จะดาวน์โหลด backup ของข้อมูลปัจจุบันให้อัตโนมัติ และเขียนแบบ all-or-nothing
+- เตือน backup เมื่อมีข้อมูลและไม่ได้ backup เกิน 7 วัน (ปรับได้, 0 = ปิด)
+
+## Google Sheet "PoE2 Farm Strategy Data" → แท็บ Farming Log
+
+ปุ่ม **Copy TSV → Sheet** (session summary และ farm) คัดลอก 1 แถว 11 ช่องตรงคอลัมน์ A–K:
+`Date | League | Strategy / Mechanic | Map tier | Maps run | Time (min) | Input cost (div) | Gross loot sold (div) | Unsold value (div) | Deaths | Notes`
+L (Net) / M (Div per hour) / N (ROI) เป็น `ARRAYFORMULA` ในแถว 1 — ถ้าวางทับ L:N สูตรจะ #REF ทั้งคอลัมน์ ตัวสร้าง TSV จึงบังคับ 11 ช่องเสมอ และกัน formula injection (ข้อความที่ขึ้นต้นด้วย `= + - @`)
+มูลค่าดรอปที่แอปประเมินใส่ I (Unsold) เป็นค่า default เพราะยังไม่ได้ขายจริง เลือกให้ใส่ H ได้ (สูตร Net ของ Sheet = H − G จึงไม่นับ I)
+
+## Game data pipeline
+
+```
+npm run data:update   # ดึง repoe-fork/poe2 (ไฟล์เกมที่ extract แล้ว) → data/*.json
+npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอร์ชันเกมล่าสุด
+```
+
+- `data/game-data.json` — เวอร์ชันไฟล์เกม + สถานะ dataset (แสดงเป็นป้ายบนทุกหน้า)
+- `data/exchange-items.json` — Metadata id → ชื่อ (ใช้แปลง id ของ GGG exchange)
+- `data/tablet-mods.generated.json` — mod ของ Precursor Tablet จากไฟล์เกม (รูปแบบเดียวกับ `TABLET_CATALOG`)
+- `data/tablet-diff.json` — ส่วนที่ `tablet-catalog.js` ต่างจากไฟล์เกม (0.5.5.10: ต่างเฉพาะ common/Abyss/Temple บางบรรทัด)
+
+## Dev
+
+```
+npm test              # node:test — price engine, migration, backup/import, TSV, API allowlist
+npm run dev           # http://localhost:3000 (static + /api เหมือน Vercel)
+```
+
+ทุกการแก้ทำบน branch แยก → Vercel preview → merge เข้า `main` หลังเจ้าของตรวจ preview แล้วเท่านั้น
+
+## TODO สำหรับ 1.0 (Conquerors of Wraeclast, 11 ธ.ค. 2026 PST)
+
+รอ patch notes / ไฟล์เกม 1.0:
+- [ ] `npm run data:update` หลัง repoe-fork export 1.0 → ตรวจ `data/tablet-diff.json` แล้วอัปเดต `tablet-catalog.js` (ชนิด tablet ใหม่/ที่ถูกลบ, ช่วงค่า mod, unique tablet) และ bump `checkedAt` + `datasets.tabletCatalog` ใน `data/game-data.json`
+- [ ] `contentDrops.json`: ตรวจทุก content (Ritual, Breach, Delirium, Expedition, Abyss, Essence, Strongboxes, Azmeri Spirits, Rogue Exiles, Overseer, Irradiated, Temple) ว่ายังมีใน 1.0 ไหม, หมวดราคา (`scoutCategory`) และ unique/omen ที่เกี่ยวข้อง (`uniqueItems`, `extraItems`, `tabletItems` เช่น "Unforeseen Consequences" ที่ใช้ได้ 1 ครั้ง) แล้วตั้ง `needs1_0Review: false`
+- [ ] `farm-core.js` `contents` / `types` และ `app.js` `CONTENT` ให้ตรงกับรายการ 1.0
+- [ ] `currency-units.js`: รายการ currency ที่แสดงเป็น Divine (Mirror, Hinekora's Lock, Perfect …) — ตรวจกับเรท 1.0
+- [ ] Metadata id ของ Divine/Exalted/Chaos ใน `lib/price-engine.js` (คาดว่าไม่เปลี่ยน แต่ต้องยืนยันกับ exchange ชั่วโมงแรกของลีก)
+- [ ] ชื่อลีก "Conquerors of Wraeclast" ใน trade2 leagues และ type/หมวดของ poe.ninja / POE2 Scout สำหรับลีกใหม่ (`NINJA_TYPE_CATEGORY`, allowlist ใน `api/ninja.js`)
+
+วันเปิดลีก:
+- [ ] ชั่วโมงแรกๆ GGG exchange มี volume น้อย → ราคาหลายตัวจะเป็น `single-source`/`warn` เป็นเรื่องปกติ; ถ้า third-party ยังไม่มีลีกใหม่ ให้เลือกลีกเองจากแถบบน
+- [ ] ตรวจว่า `/api/leagues` เลือก Conquerors of Wraeclast (ไม่ใช่ลีก event)
+
+## ข้อเสนอ: ส่งเข้า Google Sheet ตรง (ยังไม่ได้ทำ — รออนุมัติ)
+
+Google Apps Script web app ผูกกับ Sheet (execute as: owner, access: anyone) รับ `POST` (Content-Type `text/plain` เพื่อเลี่ยง CORS preflight) → ตรวจว่า body เป็น 11 ช่องตาม schema → `LockService` → `appendRow` เฉพาะ A–K ในแถวว่างแรก (ไม่แตะ L–N)
+ไม่มี secret ฝั่ง client: URL ของ web app เก็บใน settings ของเบราว์เซอร์แต่ละเครื่อง (ไม่อยู่ใน repo) ข้อจำกัดคือใครรู้ URL ก็เพิ่มแถวได้ → ป้องกันด้วย validation ใน script, จำกัดจำนวนแถวต่อชั่วโมง และ dedupe ด้วย session id ใน Notes

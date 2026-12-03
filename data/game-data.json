@@ -1,0 +1,26 @@
+{
+ "gameVersion": "0.5.5.10",
+ "generatedAt": "2026-12-03T02:12:34.061Z",
+ "sources": {
+  "repoe": "https://github.com/repoe-fork/poe2"
+ },
+ "datasets": {
+  "contentDrops": {
+   "file": "contentDrops.json",
+   "basedOn": "0.5",
+   "checkedAt": "2026-10-03",
+   "needs1_0Review": true
+  },
+  "tabletCatalog": {
+   "file": "tablet-catalog.js",
+   "basedOn": "0.5",
+   "checkedAt": "2026-10-03",
+   "needs1_0Review": true
+  },
+  "tradeStats": {
+   "file": "tablet-trade-stats.js",
+   "live": "/api/trade-stats",
+   "note": "static file is offline fallback only"
+  }
+ }
+}

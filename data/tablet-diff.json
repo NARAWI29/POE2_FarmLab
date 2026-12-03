@@ -1,0 +1,60 @@
+{
+ "gameVersion": "0.5.5.10",
+ "common": {
+  "onlyInApp": [
+   "Map contains 1 additional Summoning Circles",
+   "Unique Monsters have 1 additional Rare Modifiers"
+  ],
+  "onlyInGame": [
+   "Map contains an additional Shrine",
+   "Map has {value}% increased chance to contain Strongboxes",
+   "Map contains an additional Strongbox",
+   "Map contains an additional Essence",
+   "Map is inhabited by 1 additional Rogue Exile",
+   "Map contains an additional Summoning Circle",
+   "Unique Monsters have 1 additional Rare Modifier"
+  ]
+ },
+ "types": {
+  "Breach": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Ritual": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Delirium": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Expedition": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Overseer": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Abyss": {
+   "onlyInApp": [
+    "Map contains 1 additional Abysses"
+   ],
+   "onlyInGame": [
+    "Map contains an additional Abyss"
+   ]
+  },
+  "Irradiated": {
+   "onlyInApp": [],
+   "onlyInGame": []
+  },
+  "Temple": {
+   "onlyInApp": [
+    "1 extra packs of Monsters around Vaal Beacons in Map"
+   ],
+   "onlyInGame": [
+    "1 extra pack of Monsters around Vaal Beacons in Map"
+   ]
+  }
+ }
+}

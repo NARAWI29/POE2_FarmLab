@@ -17,8 +17,12 @@
   if(!league?.Value)throw Error('ไม่พบลีก PoE2 ปัจจุบันใน POE2 Scout');
   return {realm,league};
  }
- async function currentLeague(){return (await resolveScoutLeague()).league.Value}
- async function refreshPrices(){
+ // 2.0: league = manual setting > official list (/api/leagues) > POE2 Scout IsCurrent.
+ async function currentLeague(){if(root.PriceSources)return (await root.PriceSources.resolveLeague()).league;return (await resolveScoutLeague()).league.Value}
+ // 2.0: multi-source prices (GGG exchange primary, poe.ninja + POE2 Scout as comparators).
+ // The cache keeps the v1 shape, so map-log / farm / summary code reads it unchanged.
+ async function refreshPrices(){if(root.PriceSources&&root.PriceEngine&&root.ExileSettings){const data=await root.PriceSources.refresh();write(PRICES,data);return data}return legacyRefreshPrices()}
+ async function legacyRefreshPrices(){
   const getJson=async(path,params={})=>{const url=new URL(API,location.href);url.searchParams.set('path',path);for(const [key,value]of Object.entries(params))if(value!==undefined&&value!=='')url.searchParams.set(key,String(value));const response=await fetch(url.toString(),{headers:{Accept:'application/json'}});if(!response.ok)throw Error('POE2 Scout HTTP '+response.status+' at '+url.pathname);return response.json()};
   const config=await fetch('contentDrops.json').then(r=>{if(!r.ok)throw Error('contentDrops.json unavailable');return r.json()});
   const {realm,league}=await resolveScoutLeague();
