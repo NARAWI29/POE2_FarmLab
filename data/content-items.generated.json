@@ -1,0 +1,7418 @@
+{
+ "generatedAt": "2026-12-03T03:02:18.140Z",
+ "gameVersion": "0.5.5.10",
+ "league": "Forbidden Rites",
+ "sources": {
+  "gameFiles": "repoe-fork/poe2",
+  "dropSource": "https://poe2db.tw/us/",
+  "priceCategory": [
+   "api.poe2scout.com",
+   "poe.ninja"
+  ]
+ },
+ "stale": [],
+ "missingPages": [
+  "Irradiated: page has no item cards (https://poe2db.tw/us/Irradiated)",
+  "Overseer: page has no item cards (https://poe2db.tw/us/Map_Boss)",
+  "Temple: page has no item cards (https://poe2db.tw/us/Incursion)",
+  "Strongbox: https://poe2db.tw/us/Strongboxes -> HTTP 404",
+  "Rogue Exiles: page has no item cards (https://poe2db.tw/us/Rogue_Exiles)",
+  "Azmeri: page has no item cards (https://poe2db.tw/us/Azmeri)",
+  "Shrine: https://poe2db.tw/us/Shrines -> HTTP 404",
+  "Verisium: page has no item cards (https://poe2db.tw/us/Verisium)",
+  "Trial of Chaos: https://poe2db.tw/us/Trial_of_Chaos -> HTTP 404",
+  "Delve: page has no item cards (https://poe2db.tw/us/Delve)",
+  "Heist: page has no item cards (https://poe2db.tw/us/Heist)"
+ ],
+ "unmatchedCategories": [],
+ "ninjaTypes": [
+  "Currency",
+  "Fragments",
+  "Abyss",
+  "UncutGems",
+  "LineageSupportGems",
+  "Essences",
+  "SoulCores",
+  "Idols",
+  "Runes",
+  "Ritual",
+  "Expedition",
+  "Delirium",
+  "Breach",
+  "Verisium"
+ ],
+ "scoutCategories": [
+  [
+   "currency",
+   "Currency"
+  ],
+  [
+   "fragments",
+   "Fragments"
+  ],
+  [
+   "runes",
+   "Runes"
+  ],
+  [
+   "essences",
+   "Essences"
+  ],
+  [
+   "ultimatum",
+   "Soul Cores"
+  ],
+  [
+   "expedition",
+   "Expedition Coinage & Artifacts"
+  ],
+  [
+   "ritual",
+   "Ritual Omens"
+  ],
+  [
+   "vaultkeys",
+   "Reliquary Keys"
+  ],
+  [
+   "breach",
+   "Breach"
+  ],
+  [
+   "abyss",
+   "Abyssal Bones"
+  ],
+  [
+   "uncutgems",
+   "Uncut Gems"
+  ],
+  [
+   "lineagesupportgems",
+   "Lineage Support Gems"
+  ],
+  [
+   "delirium",
+   "Delirium"
+  ],
+  [
+   "incursion",
+   "Incursion"
+  ],
+  [
+   "idol",
+   "Idols"
+  ],
+  [
+   "verisium",
+   "Verisium"
+  ],
+  [
+   "vaal",
+   "Vaal"
+  ]
+ ],
+ "contents": {
+  "Breach": {
+   "tablet": "Breach Tablet",
+   "poe2db": "https://poe2db.tw/us/Breach",
+   "stale": false,
+   "items": [
+    "Adaptive Catalyst",
+    "Beyond Reach",
+    "Breach Ring",
+    "Breach Splinter",
+    "Breach Tablet",
+    "Breachlord Sac",
+    "Breachstone",
+    "Carapace Catalyst",
+    "Chayula's Catalyst",
+    "Choir of the Storm",
+    "Controlled Metamorphosis",
+    "Esh's Catalyst",
+    "Flesh Catalyst",
+    "Hand of Wisdom and Action",
+    "Necrotic Catalyst",
+    "Neural Catalyst",
+    "Nightfall",
+    "Reaver Catalyst",
+    "Refined Adaptive Catalyst",
+    "Refined Carapace Catalyst",
+    "Refined Chayula's Catalyst",
+    "Refined Esh's Catalyst",
+    "Refined Flesh Catalyst",
+    "Refined Necrotic Catalyst",
+    "Refined Neural Catalyst",
+    "Refined Reaver Catalyst",
+    "Refined Sibilant Catalyst",
+    "Refined Skittering Catalyst",
+    "Refined Tul's Catalyst",
+    "Refined Uul-Netol's Catalyst",
+    "Refined Xoph's Catalyst",
+    "Sibilant Catalyst",
+    "Skin of the Loyal",
+    "Skittering Catalyst",
+    "The Pandemonius",
+    "Tul's Catalyst",
+    "Uul-Netol's Catalyst",
+    "Wraeclast Besieged",
+    "Xoph's Catalyst"
+   ]
+  },
+  "Expedition": {
+   "tablet": "Expedition Tablet",
+   "poe2db": "https://poe2db.tw/us/Expedition",
+   "stale": false,
+   "items": [
+    "Aldur's Legacy",
+    "Astrid's Creativity",
+    "Betrayal of Aldur",
+    "Blazing Flux",
+    "Breath of Aldur",
+    "Cadigan's Epiphany",
+    "Carved Cunning",
+    "Carved Majesty",
+    "Carved Mischief",
+    "Carved Tenacity",
+    "Chilling Flux",
+    "Crackling Flux",
+    "Emergent Instinct",
+    "Emergent Possibility",
+    "Emergent Protection",
+    "Emergent Vigour",
+    "Eventide Petals",
+    "Expedition Logbook",
+    "Expedition Tablet",
+    "Heroic Tragedy",
+    "Ire of Aldur",
+    "Katla's Gloom",
+    "Keeper of the Arc",
+    "Kolr's Hunt",
+    "Liquid Verisium",
+    "Medved's Saga",
+    "Medved's Tending",
+    "Olroth's Resolve",
+    "Olroth's Saga",
+    "Olrovasara",
+    "Passion of Aldur",
+    "Perfect Flux",
+    "Serle's Triumph",
+    "Svalinn",
+    "Thaumaturgic Flux (Level 13)",
+    "Thaumaturgic Flux (Level 14)",
+    "Thaumaturgic Flux (Level 15)",
+    "Thaumaturgic Flux (Level 16)",
+    "Thaumaturgic Flux (Level 17)",
+    "Thaumaturgic Flux (Level 18)",
+    "Thaumaturgic Flux (Level 19)",
+    "Thaumaturgic Flux (Level 20)",
+    "Thrud's Might",
+    "Uhtred's Chalice",
+    "Uhtred's Saga",
+    "Uhtred's Sidereus",
+    "Void Flux",
+    "Vorana's Carnage",
+    "Vorana's Saga"
+   ]
+  },
+  "Delirium": {
+   "tablet": "Delirium Tablet",
+   "poe2db": "https://poe2db.tw/us/Delirium",
+   "stale": false,
+   "items": [
+    "Ancient Concentrated Liquid Fear",
+    "Ancient Concentrated Liquid Isolation",
+    "Ancient Concentrated Liquid Suffering",
+    "Ancient Diluted Liquid Greed",
+    "Ancient Diluted Liquid Guilt",
+    "Ancient Diluted Liquid Ire",
+    "Ancient Liquid Despair",
+    "Ancient Liquid Disgust",
+    "Ancient Liquid Envy",
+    "Ancient Liquid Paranoia",
+    "Ancient Potent Liquid Contempt",
+    "Ancient Potent Liquid Ferocity",
+    "Ancient Potent Liquid Melancholy",
+    "Assailum",
+    "Clear Skies",
+    "Collapsing Horizon",
+    "Concentrated Liquid Fear",
+    "Concentrated Liquid Isolation",
+    "Concentrated Liquid Suffering",
+    "Delirium Tablet",
+    "Diluted Liquid Greed",
+    "Diluted Liquid Guilt",
+    "Diluted Liquid Ire",
+    "Liquid Despair",
+    "Liquid Disgust",
+    "Liquid Envy",
+    "Liquid Paranoia",
+    "Megalomaniac",
+    "Melting Maelstrom",
+    "Perfidy",
+    "Potent Liquid Contempt",
+    "Potent Liquid Ferocity",
+    "Potent Liquid Melancholy",
+    "Raven's Reflection",
+    "Raven-Touched Shard",
+    "Simulacrum",
+    "Simulacrum Splinter",
+    "Strugglescream",
+    "Voices"
+   ]
+  },
+  "Ritual": {
+   "tablet": "Ritual Tablet",
+   "poe2db": "https://poe2db.tw/us/Ritual",
+   "stale": false,
+   "items": [
+    "An Audience with the King",
+    "Call of the Shadows",
+    "Freedom of Faith",
+    "From Nothing",
+    "Head of the King",
+    "Idol of Alira",
+    "Idol of Eramir",
+    "Idol of Greust",
+    "Idol of Kraityn",
+    "Idol of Oak",
+    "Idol of Silk",
+    "Idol of Yeena",
+    "Idol of the Martyr",
+    "Idol of the Pharisee",
+    "Idol of the Sycophant",
+    "Ingenuity",
+    "Omen of Amelioration",
+    "Omen of Answered Prayers",
+    "Omen of Bartering",
+    "Omen of Catalysing Exaltation",
+    "Omen of Chance",
+    "Omen of Chaotic Effectiveness",
+    "Omen of Chaotic Monsters",
+    "Omen of Chaotic Quantity",
+    "Omen of Chaotic Rarity",
+    "Omen of Dextral Alchemy",
+    "Omen of Dextral Annulment",
+    "Omen of Dextral Coronation",
+    "Omen of Dextral Crystallisation",
+    "Omen of Dextral Erasure",
+    "Omen of Dextral Exaltation",
+    "Omen of Gambling",
+    "Omen of Greater Annulment",
+    "Omen of Greater Exaltation",
+    "Omen of Refreshment",
+    "Omen of Reinforcements",
+    "Omen of Resurgence",
+    "Omen of Sanctification",
+    "Omen of Secret Compartments",
+    "Omen of Sinistral Alchemy",
+    "Omen of Sinistral Annulment",
+    "Omen of Sinistral Coronation",
+    "Omen of Sinistral Crystallisation",
+    "Omen of Sinistral Erasure",
+    "Omen of Sinistral Exaltation",
+    "Omen of Whittling",
+    "Omen of the Ancients",
+    "Omen of the Blessed",
+    "Omen of the Hunt",
+    "Pragmatism",
+    "Ritual Tablet",
+    "Sacred Bloom",
+    "Snake Idol",
+    "The Burden of Shadows"
+   ]
+  },
+  "Irradiated": {
+   "tablet": "Irradiated Tablet",
+   "poe2db": "https://poe2db.tw/us/Irradiated",
+   "stale": false,
+   "items": [
+    "Mastered Domain"
+   ]
+  },
+  "Overseer": {
+   "tablet": "Overseer Tablet",
+   "poe2db": "https://poe2db.tw/us/Map_Boss",
+   "stale": false,
+   "items": [
+    "Cruel Hegemony",
+    "Season of the Hunt"
+   ]
+  },
+  "Abyss": {
+   "tablet": "Abyss Tablet",
+   "poe2db": "https://poe2db.tw/us/Abyss",
+   "stale": false,
+   "items": [
+    "Abyss Tablet",
+    "Altered Collarbone",
+    "Amanamu's Gaze",
+    "Ancient Collarbone",
+    "Ancient Jawbone",
+    "Ancient Rib",
+    "Darkness Enthroned",
+    "Gnawed Collarbone",
+    "Gnawed Jawbone",
+    "Gnawed Rib",
+    "Grip of Kulemak",
+    "Heart of the Well",
+    "Kulemak's Invitation",
+    "Kurgal's Gaze",
+    "Omen of Abyssal Echoes",
+    "Omen of Dextral Necromancy",
+    "Omen of Light",
+    "Omen of Putrefaction",
+    "Omen of Sinistral Necromancy",
+    "Omen of the Blackblooded",
+    "Omen of the Liege",
+    "Omen of the Sovereign",
+    "Preserved Collarbone",
+    "Preserved Cranium",
+    "Preserved Jawbone",
+    "Preserved Rib",
+    "Preserved Vertebrae",
+    "Tecrod's Gaze",
+    "The Unborn Lich",
+    "Ulaman's Gaze",
+    "Undying Hate",
+    "Unforeseen Consequences"
+   ]
+  },
+  "Temple": {
+   "tablet": "Temple Tablet",
+   "poe2db": "https://poe2db.tw/us/Incursion",
+   "stale": false,
+   "items": [
+    "Ancient Infuser",
+    "Architect's Orb",
+    "Citaqualotl's Thesis",
+    "Core Destabiliser",
+    "Crystallised Corruption",
+    "Guatelitzi's Thesis",
+    "Jiquani's Thesis",
+    "Orb of Extraction",
+    "Quipolatl's Thesis",
+    "Vaal Cultivation Orb",
+    "Vaal Siphoner"
+   ]
+  },
+  "Essence": {
+   "tablet": null,
+   "poe2db": "https://poe2db.tw/us/Essence",
+   "stale": false,
+   "items": [
+    "Adaptive Alloy",
+    "Celestial Alloy",
+    "Cyclonic Alloy",
+    "Essence of Abrasion",
+    "Essence of Alacrity",
+    "Essence of Battle",
+    "Essence of Command",
+    "Essence of Delirium",
+    "Essence of Electricity",
+    "Essence of Enhancement",
+    "Essence of Flames",
+    "Essence of Grounding",
+    "Essence of Haste",
+    "Essence of Horror",
+    "Essence of Hysteria",
+    "Essence of Ice",
+    "Essence of Insanity",
+    "Essence of Insulation",
+    "Essence of Opulence",
+    "Essence of Ruin",
+    "Essence of Seeking",
+    "Essence of Sorcery",
+    "Essence of Thawing",
+    "Essence of the Abyss",
+    "Essence of the Body",
+    "Essence of the Breach",
+    "Essence of the Infinite",
+    "Essence of the Mind",
+    "Expansive Alloy",
+    "Greater Essence of Abrasion",
+    "Greater Essence of Alacrity",
+    "Greater Essence of Battle",
+    "Greater Essence of Command",
+    "Greater Essence of Electricity",
+    "Greater Essence of Enhancement",
+    "Greater Essence of Flames",
+    "Greater Essence of Grounding",
+    "Greater Essence of Haste",
+    "Greater Essence of Ice",
+    "Greater Essence of Insulation",
+    "Greater Essence of Opulence",
+    "Greater Essence of Ruin",
+    "Greater Essence of Seeking",
+    "Greater Essence of Sorcery",
+    "Greater Essence of Thawing",
+    "Greater Essence of the Body",
+    "Greater Essence of the Infinite",
+    "Greater Essence of the Mind",
+    "Lesser Essence of Abrasion",
+    "Lesser Essence of Alacrity",
+    "Lesser Essence of Battle",
+    "Lesser Essence of Command",
+    "Lesser Essence of Electricity",
+    "Lesser Essence of Enhancement",
+    "Lesser Essence of Flames",
+    "Lesser Essence of Grounding",
+    "Lesser Essence of Haste",
+    "Lesser Essence of Ice",
+    "Lesser Essence of Insulation",
+    "Lesser Essence of Opulence",
+    "Lesser Essence of Ruin",
+    "Lesser Essence of Seeking",
+    "Lesser Essence of Sorcery",
+    "Lesser Essence of Thawing",
+    "Lesser Essence of the Body",
+    "Lesser Essence of the Infinite",
+    "Lesser Essence of the Mind",
+    "Mystic Alloy",
+    "Perfect Essence of Abrasion",
+    "Perfect Essence of Alacrity",
+    "Perfect Essence of Battle",
+    "Perfect Essence of Command",
+    "Perfect Essence of Electricity",
+    "Perfect Essence of Enhancement",
+    "Perfect Essence of Flames",
+    "Perfect Essence of Grounding",
+    "Perfect Essence of Haste",
+    "Perfect Essence of Ice",
+    "Perfect Essence of Insulation",
+    "Perfect Essence of Opulence",
+    "Perfect Essence of Ruin",
+    "Perfect Essence of Seeking",
+    "Perfect Essence of Sorcery",
+    "Perfect Essence of Thawing",
+    "Perfect Essence of the Body",
+    "Perfect Essence of the Infinite",
+    "Perfect Essence of the Mind",
+    "Prismatic Alloy",
+    "Protective Alloy",
+    "Runic Alloy",
+    "Sovereign Alloy",
+    "Swift Alloy",
+    "The Runebinder's Alloy",
+    "The Runefather's Alloy",
+    "Transcendent Alloy"
+   ]
+  },
+  "Verisium": {
+   "tablet": null,
+   "poe2db": "https://poe2db.tw/us/Verisium",
+   "stale": false,
+   "items": [
+    "Adaptive Alloy",
+    "Celestial Alloy",
+    "Cyclonic Alloy",
+    "Exceptional Verisium",
+    "Expansive Alloy",
+    "Medved's Crest of the Circle",
+    "Mystic Alloy",
+    "Olroth's Crest of the Sun",
+    "Prismatic Alloy",
+    "Protective Alloy",
+    "Revered Starlit Ore",
+    "Runic Alloy",
+    "Sovereign Alloy",
+    "Swift Alloy",
+    "The Runebinder's Alloy",
+    "The Runefather's Alloy",
+    "Transcendent Alloy",
+    "Uhtred's Crest of the Chalice",
+    "Venerable Starlit Ore",
+    "Veridical Starlit Ore",
+    "Verisium",
+    "Vorana's Crest of the Scythe",
+    "Warding Starlit Ore"
+   ]
+  },
+  "Sekhemas": {
+   "tablet": null,
+   "poe2db": "https://poe2db.tw/us/Trial_of_the_Sekhemas",
+   "stale": false,
+   "items": [
+    "Against the Darkness",
+    "Amphora Relic",
+    "Coffer Relic",
+    "Diamond",
+    "Djinn Barya",
+    "Emerald",
+    "Eshtera's Path",
+    "Grand Spectrum",
+    "Incense Relic",
+    "Ruby",
+    "Safrin's Resolve",
+    "Sandstorm Visage",
+    "Sapphire",
+    "Seal Relic",
+    "Tapestry Relic",
+    "Temporalis",
+    "Test of Cunning Barya",
+    "Test of Strength Barya",
+    "Test of Time Barya",
+    "Test of Will Barya",
+    "The Burden of Leadership",
+    "The Changing Seasons",
+    "The Desperate Alliance",
+    "The Last Flame",
+    "The Peacemaker's Draught",
+    "Time-Lost Diamond",
+    "Time-Lost Emerald",
+    "Time-Lost Ruby",
+    "Time-Lost Sapphire",
+    "Urn Relic",
+    "Vase Relic",
+    "Zaida's Longevity"
+   ]
+  }
+ },
+ "items": {
+  "Abyss Tablet": {
+   "name": "Abyss Tablet",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Adaptive Alloy": {
+   "name": "Adaptive Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy2",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "adaptive-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Adaptive Catalyst": {
+   "name": "Adaptive Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityAttribute",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "adaptive-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Against the Darkness": {
+   "name": "Against the Darkness",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Time-Lost Diamond",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Time-Lost Diamond",
+   "tradable": true
+  },
+  "Aldur's Legacy": {
+   "name": "Aldur's Legacy",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "aldurs-legacy",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Altered Collarbone": {
+   "name": "Altered Collarbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketBreach",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "altered-collarbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Amanamu's Gaze": {
+   "name": "Amanamu's Gaze",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/AmanamusGaze",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "amanamus-gaze",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Amphora Relic": {
+   "name": "Amphora Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "An Audience with the King": {
+   "name": "An Audience with the King",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/MapFragments/CurrencyRitualBossFragment",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "an-audience-with-the-king",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Ancient Collarbone": {
+   "name": "Ancient Collarbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketJewelleryHigh",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "ancient-collarbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Ancient Concentrated Liquid Fear": {
+   "name": "Ancient Concentrated Liquid Fear",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost8",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-concentrated-liquid-fear",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Concentrated Liquid Isolation": {
+   "name": "Ancient Concentrated Liquid Isolation",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost10",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-concentrated-liquid-isolation",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Concentrated Liquid Suffering": {
+   "name": "Ancient Concentrated Liquid Suffering",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost9",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-concentrated-liquid-suffering",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Diluted Liquid Greed": {
+   "name": "Ancient Diluted Liquid Greed",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost3",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-diluted-liquid-greed",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Diluted Liquid Guilt": {
+   "name": "Ancient Diluted Liquid Guilt",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost2",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-diluted-liquid-guilt",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Diluted Liquid Ire": {
+   "name": "Ancient Diluted Liquid Ire",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost1",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-diluted-liquid-ire",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Infuser": {
+   "name": "Ancient Infuser",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionCorruptTablet",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "ancient-infuser",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Ancient Jawbone": {
+   "name": "Ancient Jawbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketWeaponHigh",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "ancient-jawbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Ancient Liquid Despair": {
+   "name": "Ancient Liquid Despair",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost7",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-liquid-despair",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Liquid Disgust": {
+   "name": "Ancient Liquid Disgust",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost6",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-liquid-disgust",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Liquid Envy": {
+   "name": "Ancient Liquid Envy",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost5",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-liquid-envy",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Liquid Paranoia": {
+   "name": "Ancient Liquid Paranoia",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotionTimeLost4",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-liquid-paranoia",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Potent Liquid Contempt": {
+   "name": "Ancient Potent Liquid Contempt",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost3",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-potent-liquid-contempt",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Potent Liquid Ferocity": {
+   "name": "Ancient Potent Liquid Ferocity",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost2",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-potent-liquid-ferocity",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Potent Liquid Melancholy": {
+   "name": "Ancient Potent Liquid Melancholy",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "ancient-potent-liquid-melancholy",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Ancient Rib": {
+   "name": "Ancient Rib",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketArmourHigh",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "ancient-rib",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Architect's Orb": {
+   "name": "Architect's Orb",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionDoubleCorrupt",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "architects-orb",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Assailum": {
+   "name": "Assailum",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Closed Helm",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Closed Helm",
+   "tradable": true
+  },
+  "Astrid's Creativity": {
+   "name": "Astrid's Creativity",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingAdditionalCraftedMod",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "astrids-creativity",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Betrayal of Aldur": {
+   "name": "Betrayal of Aldur",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneConvertChaos",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "betrayal-of-aldur",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Beyond Reach": {
+   "name": "Beyond Reach",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Visceral Quiver",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Visceral Quiver",
+   "tradable": true
+  },
+  "Blazing Flux": {
+   "name": "Blazing Flux",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxFire",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "blazing-flux",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Breach Ring": {
+   "name": "Breach Ring",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Breach Splinter": {
+   "name": "Breach Splinter",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyBreachShard",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "breach-splinter",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Breach Tablet": {
+   "name": "Breach Tablet",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Breachlord Sac": {
+   "name": "Breachlord Sac",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/Breach/BreachPinnacleKey",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "breachlord-sac",
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Breachstone": {
+   "name": "Breachstone",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/MapFragments/CurrencyBreachFragment",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "breachstone",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Breath of Aldur": {
+   "name": "Breath of Aldur",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneConvertCold",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "breath-of-aldur",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Cadigan's Epiphany": {
+   "name": "Cadigan's Epiphany",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingCreateJewelSocket",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "cadigans-epiphany",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Call of the Shadows": {
+   "name": "Call of the Shadows",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Pinnacle/RitualPinnacleEffigyPiece",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "call-of-the-shadows",
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Carapace Catalyst": {
+   "name": "Carapace Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "carapace-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Carved Cunning": {
+   "name": "Carved Cunning",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/CarvedCunning",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "carved-cunning",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Carved Majesty": {
+   "name": "Carved Majesty",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/CarvedMajesty",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "carved-majesty",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Carved Mischief": {
+   "name": "Carved Mischief",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/CarvedMischief",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "carved-mischief",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Carved Tenacity": {
+   "name": "Carved Tenacity",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/CarvedTenacity",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "carved-tenacity",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Celestial Alloy": {
+   "name": "Celestial Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy10",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "celestial-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Chayula's Catalyst": {
+   "name": "Chayula's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityChaos",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "chayulas-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Chilling Flux": {
+   "name": "Chilling Flux",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxCold",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "chilling-flux",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Choir of the Storm": {
+   "name": "Choir of the Storm",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Jade Amulet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Jade Amulet",
+   "tradable": true
+  },
+  "Citaqualotl's Thesis": {
+   "name": "Citaqualotl's Thesis",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/ThesisOfSacrifice",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "citaqualotls-thesis",
+   "tradable": true
+  },
+  "Clear Skies": {
+   "name": "Clear Skies",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Delirium Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Delirium Precursor Tablet",
+   "tradable": true
+  },
+  "Coffer Relic": {
+   "name": "Coffer Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Collapsing Horizon": {
+   "name": "Collapsing Horizon",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Wyrm Quarterstaff",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "weapon",
+   "baseType": "Wyrm Quarterstaff",
+   "tradable": true
+  },
+  "Concentrated Liquid Fear": {
+   "name": "Concentrated Liquid Fear",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion8",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "concentrated-liquid-fear",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Concentrated Liquid Isolation": {
+   "name": "Concentrated Liquid Isolation",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion10",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "concentrated-liquid-isolation",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Concentrated Liquid Suffering": {
+   "name": "Concentrated Liquid Suffering",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion9",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "concentrated-liquid-suffering",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Controlled Metamorphosis": {
+   "name": "Controlled Metamorphosis",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Diamond",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Diamond",
+   "tradable": true
+  },
+  "Core Destabiliser": {
+   "name": "Core Destabiliser",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionModifySoulCore",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "core-destabiliser",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Crackling Flux": {
+   "name": "Crackling Flux",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxLightning",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "crackling-flux",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Cruel Hegemony": {
+   "name": "Cruel Hegemony",
+   "dropSources": [
+    {
+     "content": "Overseer",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Overseer Precursor Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Overseer Precursor Tablet",
+   "tradable": true
+  },
+  "Crystallised Corruption": {
+   "name": "Crystallised Corruption",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionDoubleCorruptGem",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "crystallised-corruption",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Cyclonic Alloy": {
+   "name": "Cyclonic Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy6",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "cyclonic-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Darkness Enthroned": {
+   "name": "Darkness Enthroned",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Fine Belt",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Fine Belt",
+   "tradable": true
+  },
+  "Delirium Tablet": {
+   "name": "Delirium Tablet",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Diamond": {
+   "name": "Diamond",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Diluted Liquid Greed": {
+   "name": "Diluted Liquid Greed",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion3",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "diluted-liquid-greed",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Diluted Liquid Guilt": {
+   "name": "Diluted Liquid Guilt",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion2",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "diluted-liquid-guilt",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Diluted Liquid Ire": {
+   "name": "Diluted Liquid Ire",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion1",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "diluted-liquid-ire",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Djinn Barya": {
+   "name": "Djinn Barya",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Emerald": {
+   "name": "Emerald",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Emergent Instinct": {
+   "name": "Emergent Instinct",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/EmergentInstinct",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "emergent-instinct",
+   "tradable": true
+  },
+  "Emergent Possibility": {
+   "name": "Emergent Possibility",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/EmergentPossibility",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "emergent-possibility",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Emergent Protection": {
+   "name": "Emergent Protection",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/EmergentProtection",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "emergent-protection",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Emergent Vigour": {
+   "name": "Emergent Vigour",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/EmergentVigour",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "emergent-vigour",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Esh's Catalyst": {
+   "name": "Esh's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityLightning",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "eshs-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Eshtera's Path": {
+   "name": "Eshtera's Path",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ring",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Ring",
+   "tradable": true
+  },
+  "Essence of Abrasion": {
+   "name": "Essence of Abrasion",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssencePhysical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-abrasion",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Alacrity": {
+   "name": "Essence of Alacrity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceSpeedCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-alacrity",
+   "tradable": true
+  },
+  "Essence of Battle": {
+   "name": "Essence of Battle",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceAttack",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-battle",
+   "tradable": true
+  },
+  "Essence of Command": {
+   "name": "Essence of Command",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceAlly",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-command",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Delirium": {
+   "name": "Essence of Delirium",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceDelirium",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-delirium",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Electricity": {
+   "name": "Essence of Electricity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceLightning",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-electricity",
+   "tradable": true
+  },
+  "Essence of Enhancement": {
+   "name": "Essence of Enhancement",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceDefences",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-enhancement",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Flames": {
+   "name": "Essence of Flames",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceFire",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-flames",
+   "tradable": true
+  },
+  "Essence of Grounding": {
+   "name": "Essence of Grounding",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceLightningResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-grounding",
+   "tradable": true
+  },
+  "Essence of Haste": {
+   "name": "Essence of Haste",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceSpeed",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-haste",
+   "tradable": true
+  },
+  "Essence of Horror": {
+   "name": "Essence of Horror",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceHorror",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-horror",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Hysteria": {
+   "name": "Essence of Hysteria",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceHysteria",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-hysteria",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Ice": {
+   "name": "Essence of Ice",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceCold",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-ice",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Insanity": {
+   "name": "Essence of Insanity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceInsanity",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-insanity",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Insulation": {
+   "name": "Essence of Insulation",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceFireResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-insulation",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Opulence": {
+   "name": "Essence of Opulence",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceRarity",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-opulence",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Ruin": {
+   "name": "Essence of Ruin",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceChaos",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-ruin",
+   "tradable": true
+  },
+  "Essence of Seeking": {
+   "name": "Essence of Seeking",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceCritical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-seeking",
+   "tradable": true
+  },
+  "Essence of Sorcery": {
+   "name": "Essence of Sorcery",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-sorcery",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of Thawing": {
+   "name": "Essence of Thawing",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceColdResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-thawing",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of the Abyss": {
+   "name": "Essence of the Abyss",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceAbyss",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-the-abyss",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of the Body": {
+   "name": "Essence of the Body",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceLife",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-the-body",
+   "tradable": true
+  },
+  "Essence of the Breach": {
+   "name": "Essence of the Breach",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyCorruptedEssenceBreach",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-the-breach",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Essence of the Infinite": {
+   "name": "Essence of the Infinite",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceAttribute",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-the-infinite",
+   "tradable": true
+  },
+  "Essence of the Mind": {
+   "name": "Essence of the Mind",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyEssenceMana",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "essence-of-the-mind",
+   "tradable": true
+  },
+  "Eventide Petals": {
+   "name": "Eventide Petals",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Veridical Chain",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Veridical Chain",
+   "tradable": true
+  },
+  "Exceptional Verisium": {
+   "name": "Exceptional Verisium",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetal2",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "exceptional-verisium",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Expansive Alloy": {
+   "name": "Expansive Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy4",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "expansive-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Expedition Logbook": {
+   "name": "Expedition Logbook",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Expedition/Expedition2Logbook",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "expedition-logbook",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Expedition Tablet": {
+   "name": "Expedition Tablet",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Flesh Catalyst": {
+   "name": "Flesh Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityLife",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "flesh-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Freedom of Faith": {
+   "name": "Freedom of Faith",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ritual Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Ritual Precursor Tablet",
+   "tradable": true
+  },
+  "From Nothing": {
+   "name": "From Nothing",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "The King in the Mists",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Diamond",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Diamond",
+   "tradable": true
+  },
+  "Gnawed Collarbone": {
+   "name": "Gnawed Collarbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketJewelleryLow",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "gnawed-collarbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Gnawed Jawbone": {
+   "name": "Gnawed Jawbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketWeaponLow",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "gnawed-jawbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Gnawed Rib": {
+   "name": "Gnawed Rib",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketArmourLow",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "gnawed-rib",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Grand Spectrum": {
+   "name": "Grand Spectrum",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ruby",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Ruby",
+   "tradable": true
+  },
+  "Greater Essence of Abrasion": {
+   "name": "Greater Essence of Abrasion",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssencePhysical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-abrasion",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Alacrity": {
+   "name": "Greater Essence of Alacrity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceSpeedCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-alacrity",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Battle": {
+   "name": "Greater Essence of Battle",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceAttack",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-battle",
+   "tradable": true
+  },
+  "Greater Essence of Command": {
+   "name": "Greater Essence of Command",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceAlly",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-command",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Electricity": {
+   "name": "Greater Essence of Electricity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceLightning",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-electricity",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Enhancement": {
+   "name": "Greater Essence of Enhancement",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceDefences",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-enhancement",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Flames": {
+   "name": "Greater Essence of Flames",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceFire",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-flames",
+   "tradable": true
+  },
+  "Greater Essence of Grounding": {
+   "name": "Greater Essence of Grounding",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceLightningResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-grounding",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Haste": {
+   "name": "Greater Essence of Haste",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceSpeed",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-haste",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Ice": {
+   "name": "Greater Essence of Ice",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceCold",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-ice",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Insulation": {
+   "name": "Greater Essence of Insulation",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceFireResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-insulation",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Opulence": {
+   "name": "Greater Essence of Opulence",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceRarity",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-opulence",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Ruin": {
+   "name": "Greater Essence of Ruin",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceChaos",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-ruin",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Seeking": {
+   "name": "Greater Essence of Seeking",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceCritical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-seeking",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Sorcery": {
+   "name": "Greater Essence of Sorcery",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-sorcery",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of Thawing": {
+   "name": "Greater Essence of Thawing",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceColdResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-thawing",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of the Body": {
+   "name": "Greater Essence of the Body",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceLife",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-the-body",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of the Infinite": {
+   "name": "Greater Essence of the Infinite",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceAttribute",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-the-infinite",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Greater Essence of the Mind": {
+   "name": "Greater Essence of the Mind",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyGreaterEssenceMana",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "greater-essence-of-the-mind",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Grip of Kulemak": {
+   "name": "Grip of Kulemak",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Abyssal Signet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Abyssal Signet",
+   "tradable": true
+  },
+  "Guatelitzi's Thesis": {
+   "name": "Guatelitzi's Thesis",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/ThesisOfBlood",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "guatelitzis-thesis",
+   "ninjaType": "SoulCores",
+   "tradable": true
+  },
+  "Hand of Wisdom and Action": {
+   "name": "Hand of Wisdom and Action",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Spiral Wraps",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Furtive Wraps",
+   "tradable": true
+  },
+  "Head of the King": {
+   "name": "Head of the King",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/Ritual/RitualPinnacleKey",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "head-of-the-king",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Heart of the Well": {
+   "name": "Heart of the Well",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Diamond",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Diamond",
+   "tradable": true
+  },
+  "Heroic Tragedy": {
+   "name": "Heroic Tragedy",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Olroth, Origin of the Fall",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Timeless Jewel",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Timeless Jewel",
+   "tradable": true
+  },
+  "Idol of Alira": {
+   "name": "Idol of Alira",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial5",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-alira",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Eramir": {
+   "name": "Idol of Eramir",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial3",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-eramir",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Greust": {
+   "name": "Idol of Greust",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial1",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-greust",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Kraityn": {
+   "name": "Idol of Kraityn",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial6",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-kraityn",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Oak": {
+   "name": "Idol of Oak",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial4",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-oak",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Silk": {
+   "name": "Idol of Silk",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial7",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-silk",
+   "tradable": true
+  },
+  "Idol of the Martyr": {
+   "name": "Idol of the Martyr",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolCorrupted2",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-the-martyr",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of the Pharisee": {
+   "name": "Idol of the Pharisee",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolCorrupted3",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-the-pharisee",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of the Sycophant": {
+   "name": "Idol of the Sycophant",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolCorrupted1",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-the-sycophant",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Idol of Yeena": {
+   "name": "Idol of Yeena",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/IdolSpecial2",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "idol-of-yeena",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Incense Relic": {
+   "name": "Incense Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Ingenuity": {
+   "name": "Ingenuity",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "The King in the Mists",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Utility Belt",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Utility Belt",
+   "tradable": true
+  },
+  "Ire of Aldur": {
+   "name": "Ire of Aldur",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneConvertLightning",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "ire-of-aldur",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Jiquani's Thesis": {
+   "name": "Jiquani's Thesis",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/ThesisOfSouls",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "jiquanis-thesis",
+   "ninjaType": "SoulCores",
+   "tradable": true
+  },
+  "Katla's Gloom": {
+   "name": "Katla's Gloom",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingDecayInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "katlas-gloom",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Keeper of the Arc": {
+   "name": "Keeper of the Arc",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Olroth, Origin of the Fall",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Spiritbone Crown",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Spiritbone Crown",
+   "tradable": true
+  },
+  "Kolr's Hunt": {
+   "name": "Kolr's Hunt",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingMarksmanInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "kolrs-hunt",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Kulemak's Invitation": {
+   "name": "Kulemak's Invitation",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/Abyss/AbyssPinnacleKey",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "kulemaks-invitation",
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Kurgal's Gaze": {
+   "name": "Kurgal's Gaze",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/KurgalsGaze",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "kurgals-gaze",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Lesser Essence of Abrasion": {
+   "name": "Lesser Essence of Abrasion",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssencePhysical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-abrasion",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Alacrity": {
+   "name": "Lesser Essence of Alacrity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceSpeedCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-alacrity",
+   "tradable": true
+  },
+  "Lesser Essence of Battle": {
+   "name": "Lesser Essence of Battle",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceAttack",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-battle",
+   "tradable": true
+  },
+  "Lesser Essence of Command": {
+   "name": "Lesser Essence of Command",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceAlly",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-command",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Electricity": {
+   "name": "Lesser Essence of Electricity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceLightning",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-electricity",
+   "tradable": true
+  },
+  "Lesser Essence of Enhancement": {
+   "name": "Lesser Essence of Enhancement",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceDefences",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-enhancement",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Flames": {
+   "name": "Lesser Essence of Flames",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceFire",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-flames",
+   "tradable": true
+  },
+  "Lesser Essence of Grounding": {
+   "name": "Lesser Essence of Grounding",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceLightningResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-grounding",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Haste": {
+   "name": "Lesser Essence of Haste",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceSpeed",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-haste",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Ice": {
+   "name": "Lesser Essence of Ice",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceCold",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-ice",
+   "tradable": true
+  },
+  "Lesser Essence of Insulation": {
+   "name": "Lesser Essence of Insulation",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceFireResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-insulation",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Opulence": {
+   "name": "Lesser Essence of Opulence",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceRarity",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-opulence",
+   "tradable": true
+  },
+  "Lesser Essence of Ruin": {
+   "name": "Lesser Essence of Ruin",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceChaos",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-ruin",
+   "tradable": true
+  },
+  "Lesser Essence of Seeking": {
+   "name": "Lesser Essence of Seeking",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceCritical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-seeking",
+   "tradable": true
+  },
+  "Lesser Essence of Sorcery": {
+   "name": "Lesser Essence of Sorcery",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-sorcery",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of Thawing": {
+   "name": "Lesser Essence of Thawing",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceColdResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-thawing",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of the Body": {
+   "name": "Lesser Essence of the Body",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceLife",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-the-body",
+   "tradable": true
+  },
+  "Lesser Essence of the Infinite": {
+   "name": "Lesser Essence of the Infinite",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceAttribute",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-the-infinite",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Lesser Essence of the Mind": {
+   "name": "Lesser Essence of the Mind",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyLesserEssenceMana",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "lesser-essence-of-the-mind",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Liquid Despair": {
+   "name": "Liquid Despair",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion7",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "liquid-despair",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Liquid Disgust": {
+   "name": "Liquid Disgust",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion6",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "liquid-disgust",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Liquid Envy": {
+   "name": "Liquid Envy",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion5",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "liquid-envy",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Liquid Paranoia": {
+   "name": "Liquid Paranoia",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/DistilledEmotion4",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "liquid-paranoia",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Liquid Verisium": {
+   "name": "Liquid Verisium",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyRerollRemnant",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "liquid-verisium",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Mastered Domain": {
+   "name": "Mastered Domain",
+   "dropSources": [
+    {
+     "content": "Irradiated",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Irradiated Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Irradiated Tablet",
+   "tradable": true
+  },
+  "Medved's Crest of the Circle": {
+   "name": "Medved's Crest of the Circle",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetalUnique1",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "medveds-crest-of-the-circle",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Medved's Saga": {
+   "name": "Medved's Saga",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Expedition/Expedition2LogbookMedved",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "medveds-saga",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Medved's Tending": {
+   "name": "Medved's Tending",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingSoulInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "medveds-tending",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Megalomaniac": {
+   "name": "Megalomaniac",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Diamond",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Diamond",
+   "tradable": true
+  },
+  "Melting Maelstrom": {
+   "name": "Melting Maelstrom",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ultimate Mana Flask",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "flask",
+   "baseType": "Ultimate Mana Flask",
+   "tradable": true
+  },
+  "Mystic Alloy": {
+   "name": "Mystic Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy8",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "mystic-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Necrotic Catalyst": {
+   "name": "Necrotic Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "necrotic-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Neural Catalyst": {
+   "name": "Neural Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityMana",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "neural-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Nightfall": {
+   "name": "Nightfall",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Glacial Fortress",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Glacial Fortress",
+   "tradable": true
+  },
+  "Olroth's Crest of the Sun": {
+   "name": "Olroth's Crest of the Sun",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetalUnique4",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "olroths-crest-of-the-sun",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Olroth's Resolve": {
+   "name": "Olroth's Resolve",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Olroth, Origin of the Fall",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ultimate Life Flask",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "flask",
+   "baseType": "Ultimate Life Flask",
+   "tradable": true
+  },
+  "Olroth's Saga": {
+   "name": "Olroth's Saga",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Expedition/Expedition2LogbookOlroth",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "olroths-saga",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Olrovasara": {
+   "name": "Olrovasara",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Olroth, Origin of the Fall",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Torment Club",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "weapon",
+   "baseType": "Torment Club",
+   "tradable": true
+  },
+  "Omen of Abyssal Echoes": {
+   "name": "Omen of Abyssal Echoes",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssRerollOptions",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-abyssal-echoes",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Amelioration": {
+   "name": "Omen of Amelioration",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnDeathPreventExpLoss",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-amelioration",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Answered Prayers": {
+   "name": "Omen of Answered Prayers",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenShrineAdditionalEffect",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-answered-prayers",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Bartering": {
+   "name": "Omen of Bartering",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenSellVendorRandomise",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-bartering",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Catalysing Exaltation": {
+   "name": "Omen of Catalysing Exaltation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnExaltConsumeQuality",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-catalysing-exaltation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Chance": {
+   "name": "Omen of Chance",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChanceNotDestroy",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-chance",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Chaotic Effectiveness": {
+   "name": "Omen of Chaotic Effectiveness",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-chaotic-effectiveness",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Chaotic Monsters": {
+   "name": "Omen of Chaotic Monsters",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosMapMonsterRarity",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-chaotic-monsters",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Chaotic Quantity": {
+   "name": "Omen of Chaotic Quantity",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosMapPackSize",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-chaotic-quantity",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Chaotic Rarity": {
+   "name": "Omen of Chaotic Rarity",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosMapItemRarity",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-chaotic-rarity",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Dextral Alchemy": {
+   "name": "Omen of Dextral Alchemy",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Omen of Dextral Annulment": {
+   "name": "Omen of Dextral Annulment",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAnnulRemoveSuffixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-dextral-annulment",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Dextral Coronation": {
+   "name": "Omen of Dextral Coronation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Omen of Dextral Crystallisation": {
+   "name": "Omen of Dextral Crystallisation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnPerfectEssenceSuffix",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-dextral-crystallisation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Dextral Erasure": {
+   "name": "Omen of Dextral Erasure",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosSuffix",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-dextral-erasure",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Dextral Exaltation": {
+   "name": "Omen of Dextral Exaltation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnExaltAddSuffixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-dextral-exaltation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Dextral Necromancy": {
+   "name": "Omen of Dextral Necromancy",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssAddSuffixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-dextral-necromancy",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Gambling": {
+   "name": "Omen of Gambling",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenGambleNoGoldCost",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-gambling",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Greater Annulment": {
+   "name": "Omen of Greater Annulment",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Omen of Greater Exaltation": {
+   "name": "Omen of Greater Exaltation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnExaltAddTwoMods",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-greater-exaltation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Light": {
+   "name": "Omen of Light",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAnnulRemoveAbyssMod",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-light",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Putrefaction": {
+   "name": "Omen of Putrefaction",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssVeilAllAndCorrupt",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-putrefaction",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Refreshment": {
+   "name": "Omen of Refreshment",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnLowLifeRecoverCharges",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-refreshment",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Reinforcements": {
+   "name": "Omen of Reinforcements",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenRogueExileSummonsPartyMember",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-reinforcements",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Resurgence": {
+   "name": "Omen of Resurgence",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnLowLifeFullyHeal",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-resurgence",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sanctification": {
+   "name": "Omen of Sanctification",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnDivineSanctify",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sanctification",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Secret Compartments": {
+   "name": "Omen of Secret Compartments",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenStrongboxOpenableAgain",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-secret-compartments",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sinistral Alchemy": {
+   "name": "Omen of Sinistral Alchemy",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Omen of Sinistral Annulment": {
+   "name": "Omen of Sinistral Annulment",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAnnulRemovePrefixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sinistral-annulment",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sinistral Coronation": {
+   "name": "Omen of Sinistral Coronation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Omen of Sinistral Crystallisation": {
+   "name": "Omen of Sinistral Crystallisation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnPerfectEssencePrefix",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sinistral-crystallisation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sinistral Erasure": {
+   "name": "Omen of Sinistral Erasure",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosPrefix",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sinistral-erasure",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sinistral Exaltation": {
+   "name": "Omen of Sinistral Exaltation",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnExaltAddPrefixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sinistral-exaltation",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Sinistral Necromancy": {
+   "name": "Omen of Sinistral Necromancy",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssAddPrefixes",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-sinistral-necromancy",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Ancients": {
+   "name": "Omen of the Ancients",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChanceAncientOrb",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-ancients",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Blackblooded": {
+   "name": "Omen of the Blackblooded",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssGuarenteeLichTypeMod3",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-blackblooded",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Blessed": {
+   "name": "Omen of the Blessed",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnDivineRerollImplicits",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-blessed",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Hunt": {
+   "name": "Omen of the Hunt",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenTormentedMonsterReleased",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-hunt",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Liege": {
+   "name": "Omen of the Liege",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssGuarenteeLichTypeMod2",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-liege",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of the Sovereign": {
+   "name": "Omen of the Sovereign",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnAbyssGuarenteeLichTypeMod1",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-the-sovereign",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Omen of Whittling": {
+   "name": "Omen of Whittling",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/OmenOnChaosLowestLevelMod",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "omen-of-whittling",
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Orb of Extraction": {
+   "name": "Orb of Extraction",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionExtractAllSocketablesCurrency",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "orb-of-extraction",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Passion of Aldur": {
+   "name": "Passion of Aldur",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneConvertFire",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "passion-of-aldur",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Perfect Essence of Abrasion": {
+   "name": "Perfect Essence of Abrasion",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssencePhysical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-abrasion",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Alacrity": {
+   "name": "Perfect Essence of Alacrity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceSpeedCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-alacrity",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Battle": {
+   "name": "Perfect Essence of Battle",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceAttack",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-battle",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Command": {
+   "name": "Perfect Essence of Command",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceAlly",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-command",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Electricity": {
+   "name": "Perfect Essence of Electricity",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceLightning",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-electricity",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Enhancement": {
+   "name": "Perfect Essence of Enhancement",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceDefences",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-enhancement",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Flames": {
+   "name": "Perfect Essence of Flames",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceFire",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-flames",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Grounding": {
+   "name": "Perfect Essence of Grounding",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceLightningResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-grounding",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Haste": {
+   "name": "Perfect Essence of Haste",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceSpeed",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-haste",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Ice": {
+   "name": "Perfect Essence of Ice",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceCold",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-ice",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Insulation": {
+   "name": "Perfect Essence of Insulation",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceFireResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-insulation",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Opulence": {
+   "name": "Perfect Essence of Opulence",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceRarity",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-opulence",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Ruin": {
+   "name": "Perfect Essence of Ruin",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceChaos",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-ruin",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Seeking": {
+   "name": "Perfect Essence of Seeking",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceCritical",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-seeking",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Sorcery": {
+   "name": "Perfect Essence of Sorcery",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceCaster",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-sorcery",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of Thawing": {
+   "name": "Perfect Essence of Thawing",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceColdResist",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-thawing",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of the Body": {
+   "name": "Perfect Essence of the Body",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceLife",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-the-body",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of the Infinite": {
+   "name": "Perfect Essence of the Infinite",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceAttribute",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-the-infinite",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Essence of the Mind": {
+   "name": "Perfect Essence of the Mind",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyPerfectEssenceMana",
+   "kind": "exchange",
+   "scoutCategory": "essences",
+   "scoutApiId": "perfect-essence-of-the-mind",
+   "ninjaType": "Essences",
+   "tradable": true
+  },
+  "Perfect Flux": {
+   "name": "Perfect Flux",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyUpgradeInherentTo20",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "perfect-flux",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Perfidy": {
+   "name": "Perfidy",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Knight Armour",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Knight Armour",
+   "tradable": true
+  },
+  "Potent Liquid Contempt": {
+   "name": "Potent Liquid Contempt",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotion3",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "potent-liquid-contempt",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Potent Liquid Ferocity": {
+   "name": "Potent Liquid Ferocity",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotion2",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "potent-liquid-ferocity",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Potent Liquid Melancholy": {
+   "name": "Potent Liquid Melancholy",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/EndgameDistilledEmotion1",
+   "kind": "exchange",
+   "scoutCategory": "delirium",
+   "scoutApiId": "potent-liquid-melancholy",
+   "ninjaType": "Delirium",
+   "tradable": true
+  },
+  "Pragmatism": {
+   "name": "Pragmatism",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "The King in the Mists",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Explorer Armour",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Explorer Armour",
+   "tradable": true
+  },
+  "Preserved Collarbone": {
+   "name": "Preserved Collarbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketJewellery",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "preserved-collarbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Preserved Cranium": {
+   "name": "Preserved Cranium",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketJewel",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "preserved-cranium",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Preserved Jawbone": {
+   "name": "Preserved Jawbone",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketWeapon",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "preserved-jawbone",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Preserved Rib": {
+   "name": "Preserved Rib",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/AbyssalBenchTicketArmour",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "preserved-rib",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Preserved Vertebrae": {
+   "name": "Preserved Vertebrae",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Prismatic Alloy": {
+   "name": "Prismatic Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy7",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "prismatic-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Protective Alloy": {
+   "name": "Protective Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy3",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "protective-alloy",
+   "tradable": true
+  },
+  "Quipolatl's Thesis": {
+   "name": "Quipolatl's Thesis",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/ThesisOfExperiments",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "quipolatls-thesis",
+   "ninjaType": "SoulCores",
+   "tradable": true
+  },
+  "Raven-Touched Shard": {
+   "name": "Raven-Touched Shard",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/AugmentAnoint",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "raven-touched-shard",
+   "ninjaType": "SoulCores",
+   "tradable": true
+  },
+  "Raven's Reflection": {
+   "name": "Raven's Reflection",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Reaver Catalyst": {
+   "name": "Reaver Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityAttack",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "reaver-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Adaptive Catalyst": {
+   "name": "Refined Adaptive Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityAttribute",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-adaptive-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Carapace Catalyst": {
+   "name": "Refined Carapace Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityDefences",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-carapace-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Chayula's Catalyst": {
+   "name": "Refined Chayula's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityChaos",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-chayulas-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Esh's Catalyst": {
+   "name": "Refined Esh's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityLightning",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-eshs-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Flesh Catalyst": {
+   "name": "Refined Flesh Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityLife",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-flesh-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Necrotic Catalyst": {
+   "name": "Refined Necrotic Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityMinion",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-necrotic-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Neural Catalyst": {
+   "name": "Refined Neural Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityMana",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-neural-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Reaver Catalyst": {
+   "name": "Refined Reaver Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityAttack",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-reaver-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Sibilant Catalyst": {
+   "name": "Refined Sibilant Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityCaster",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-sibilant-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Skittering Catalyst": {
+   "name": "Refined Skittering Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualitySpeed",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-skittering-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Tul's Catalyst": {
+   "name": "Refined Tul's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityCold",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-tuls-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Uul-Netol's Catalyst": {
+   "name": "Refined Uul-Netol's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityPhysical",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-uul-netols-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Refined Xoph's Catalyst": {
+   "name": "Refined Xoph's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelQualityFire",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "refined-xophs-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Revered Starlit Ore": {
+   "name": "Revered Starlit Ore",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumOreUniqueTheUnleashed",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "revered-starlit-ore",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Ritual Tablet": {
+   "name": "Ritual Tablet",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Ruby": {
+   "name": "Ruby",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Runic Alloy": {
+   "name": "Runic Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy1",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "runic-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Sacred Bloom": {
+   "name": "Sacred Bloom",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "ninjaType": "Ritual",
+   "tradable": true
+  },
+  "Safrin's Resolve": {
+   "name": "Safrin's Resolve",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ring",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Ring",
+   "tradable": true
+  },
+  "Sandstorm Visage": {
+   "name": "Sandstorm Visage",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Chain Tiara",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Chain Tiara",
+   "tradable": true
+  },
+  "Sapphire": {
+   "name": "Sapphire",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Seal Relic": {
+   "name": "Seal Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Season of the Hunt": {
+   "name": "Season of the Hunt",
+   "dropSources": [
+    {
+     "content": "Overseer",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Overseer Precursor Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Overseer Precursor Tablet",
+   "tradable": true
+  },
+  "Serle's Triumph": {
+   "name": "Serle's Triumph",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "serles-triumph",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Sibilant Catalyst": {
+   "name": "Sibilant Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityCaster",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "sibilant-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Simulacrum": {
+   "name": "Simulacrum",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/MapFragments/CurrencyAfflictionFragment",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "simulacrum",
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Simulacrum Splinter": {
+   "name": "Simulacrum Splinter",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyAfflictionShard",
+   "kind": "exchange",
+   "scoutCategory": "fragments",
+   "scoutApiId": "simulacrum-splinter",
+   "ninjaType": "Fragments",
+   "tradable": true
+  },
+  "Skin of the Loyal": {
+   "name": "Skin of the Loyal",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Garment",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Garment",
+   "tradable": true
+  },
+  "Skittering Catalyst": {
+   "name": "Skittering Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualitySpeed",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "skittering-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Snake Idol": {
+   "name": "Snake Idol",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/TalismanSnake",
+   "kind": "exchange",
+   "scoutCategory": "ritual",
+   "scoutApiId": "snake-idol",
+   "ninjaType": "Idols",
+   "tradable": true
+  },
+  "Sovereign Alloy": {
+   "name": "Sovereign Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy9",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "sovereign-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Strugglescream": {
+   "name": "Strugglescream",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Kosis, The Revelation",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Stellar Amulet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Stellar Amulet",
+   "tradable": true
+  },
+  "Svalinn": {
+   "name": "Svalinn",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Olroth, Origin of the Fall",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Crucible Tower Shield",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Crucible Tower Shield",
+   "tradable": true
+  },
+  "Swift Alloy": {
+   "name": "Swift Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy5",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "swift-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Tapestry Relic": {
+   "name": "Tapestry Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Tecrod's Gaze": {
+   "name": "Tecrod's Gaze",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/TecrodsGaze",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "tecrods-gaze",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Temporalis": {
+   "name": "Temporalis",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Silk Robe",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "armour",
+   "baseType": "Silk Robe",
+   "tradable": true
+  },
+  "Test of Cunning Barya": {
+   "name": "Test of Cunning Barya",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Test of Strength Barya": {
+   "name": "Test of Strength Barya",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Test of Time Barya": {
+   "name": "Test of Time Barya",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Test of Will Barya": {
+   "name": "Test of Will Barya",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Thaumaturgic Flux (Level 13)": {
+   "name": "Thaumaturgic Flux (Level 13)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel13",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-13",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 14)": {
+   "name": "Thaumaturgic Flux (Level 14)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel14",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-14",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 15)": {
+   "name": "Thaumaturgic Flux (Level 15)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel15",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-15",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 16)": {
+   "name": "Thaumaturgic Flux (Level 16)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel16",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-16",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 17)": {
+   "name": "Thaumaturgic Flux (Level 17)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel17",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-17",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 18)": {
+   "name": "Thaumaturgic Flux (Level 18)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel18",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-18",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 19)": {
+   "name": "Thaumaturgic Flux (Level 19)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel19",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-19",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Thaumaturgic Flux (Level 20)": {
+   "name": "Thaumaturgic Flux (Level 20)",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel20",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "thaumaturgic-flux-20",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "The Burden of Leadership": {
+   "name": "The Burden of Leadership",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Tapestry Relic",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "sanctum",
+   "baseType": "Tapestry Relic",
+   "tradable": true
+  },
+  "The Burden of Shadows": {
+   "name": "The Burden of Shadows",
+   "dropSources": [
+    {
+     "content": "Ritual",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "The King in the Mists",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Chiming Staff",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "weapon",
+   "baseType": "Chiming Staff",
+   "tradable": true
+  },
+  "The Changing Seasons": {
+   "name": "The Changing Seasons",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Seal Relic",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "sanctum",
+   "baseType": "Seal Relic",
+   "tradable": true
+  },
+  "The Desperate Alliance": {
+   "name": "The Desperate Alliance",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Vase Relic",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "sanctum",
+   "baseType": "Vase Relic",
+   "tradable": true
+  },
+  "The Grand Project": {
+   "name": "The Grand Project",
+   "dropSources": [
+    {
+     "content": "Generic",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Precursor Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Precursor Tablet",
+   "tradable": true
+  },
+  "The Last Flame": {
+   "name": "The Last Flame",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Incense Relic",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "sanctum",
+   "baseType": "Incense Relic",
+   "tradable": true
+  },
+  "The Pandemonius": {
+   "name": "The Pandemonius",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Xesht, We That Are One",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Lapis Amulet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Lapis Amulet",
+   "tradable": true
+  },
+  "The Peacemaker's Draught": {
+   "name": "The Peacemaker's Draught",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Amphora Relic",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "sanctum",
+   "baseType": "Amphora Relic",
+   "tradable": true
+  },
+  "The Runebinder's Alloy": {
+   "name": "The Runebinder's Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy12",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "the-runebinders-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "The Runefather's Alloy": {
+   "name": "The Runefather's Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy13",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "the-runefathers-alloy",
+   "tradable": true
+  },
+  "The Unborn Lich": {
+   "name": "The Unborn Lich",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ravenous Staff",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "weapon",
+   "baseType": "Ravenous Staff",
+   "tradable": true
+  },
+  "Thrud's Might": {
+   "name": "Thrud's Might",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "thruds-might",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Time-Lost Diamond": {
+   "name": "Time-Lost Diamond",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Time-Lost Emerald": {
+   "name": "Time-Lost Emerald",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Time-Lost Ruby": {
+   "name": "Time-Lost Ruby",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Time-Lost Sapphire": {
+   "name": "Time-Lost Sapphire",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Transcendent Alloy": {
+   "name": "Transcendent Alloy",
+   "dropSources": [
+    {
+     "content": "Essence",
+     "evidence": [
+      "poe2db-list"
+     ],
+     "confidence": "medium"
+    },
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumAlloy11",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "transcendent-alloy",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Tul's Catalyst": {
+   "name": "Tul's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityCold",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "tuls-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Uhtred's Chalice": {
+   "name": "Uhtred's Chalice",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Transcendent Mana Flask",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "flask",
+   "baseType": "Transcendent Mana Flask",
+   "tradable": true
+  },
+  "Uhtred's Crest of the Chalice": {
+   "name": "Uhtred's Crest of the Chalice",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetalUnique3",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "uhtreds-crest-of-the-chalice",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Uhtred's Saga": {
+   "name": "Uhtred's Saga",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Expedition/Expedition2LogbookUhtred",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "uhtreds-saga",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Uhtred's Sidereus": {
+   "name": "Uhtred's Sidereus",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingTimeInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "uhtreds-sidereus",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Ulaman's Gaze": {
+   "name": "Ulaman's Gaze",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/UlamansGaze",
+   "kind": "exchange",
+   "scoutCategory": "abyss",
+   "scoutApiId": "ulamans-gaze",
+   "ninjaType": "Abyss",
+   "tradable": true
+  },
+  "Undying Hate": {
+   "name": "Undying Hate",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Timeless Jewel",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Timeless Jewel",
+   "tradable": true
+  },
+  "Unforeseen Consequences": {
+   "name": "Unforeseen Consequences",
+   "dropSources": [
+    {
+     "content": "Abyss",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Abyss Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Abyss Precursor Tablet",
+   "tradable": true
+  },
+  "Urn Relic": {
+   "name": "Urn Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Uul-Netol's Catalyst": {
+   "name": "Uul-Netol's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityPhysical",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "uul-netols-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Vaal Cultivation Orb": {
+   "name": "Vaal Cultivation Orb",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionMutateUnique",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "vaal-cultivation-orb",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Vaal Siphoner": {
+   "name": "Vaal Siphoner",
+   "dropSources": [
+    {
+     "content": "Temple",
+     "evidence": [
+      "scout-category"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyIncursionVaalIncubator",
+   "kind": "exchange",
+   "scoutCategory": "incursion",
+   "scoutApiId": "vaal-siphoner",
+   "ninjaType": "Currency",
+   "tradable": true
+  },
+  "Vase Relic": {
+   "name": "Vase Relic",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "tradable": false
+  },
+  "Venerable Starlit Ore": {
+   "name": "Venerable Starlit Ore",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumOreUniqueEyesOfTheRunefather",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "venerable-starlit-ore",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Veridical Starlit Ore": {
+   "name": "Veridical Starlit Ore",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumOreUniqueEventidePetals",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "veridical-starlit-ore",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Verisium": {
+   "name": "Verisium",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetal1",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "verisium",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Visions of Paradise": {
+   "name": "Visions of Paradise",
+   "dropSources": [
+    {
+     "content": "Generic",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Precursor Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Precursor Tablet",
+   "tradable": true
+  },
+  "Voices": {
+   "name": "Voices",
+   "dropSources": [
+    {
+     "content": "Delirium",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Sapphire",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "jewel",
+   "baseType": "Sapphire",
+   "tradable": true
+  },
+  "Void Flux": {
+   "name": "Void Flux",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxChaos",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "void-flux",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Vorana's Carnage": {
+   "name": "Vorana's Carnage",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "poe2db-item"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/SoulCores/RuneWarpingBerserkerInfluence",
+   "kind": "exchange",
+   "scoutCategory": "runes",
+   "scoutApiId": "voranas-carnage",
+   "ninjaType": "Runes",
+   "tradable": true
+  },
+  "Vorana's Crest of the Scythe": {
+   "name": "Vorana's Crest of the Scythe",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumMetalUnique2",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "voranas-crest-of-the-scythe",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Vorana's Saga": {
+   "name": "Vorana's Saga",
+   "dropSources": [
+    {
+     "content": "Expedition",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Expedition/Expedition2LogbookVorana",
+   "kind": "exchange",
+   "scoutCategory": "expedition",
+   "scoutApiId": "voranas-saga",
+   "ninjaType": "Expedition",
+   "tradable": true
+  },
+  "Warding Starlit Ore": {
+   "name": "Warding Starlit Ore",
+   "dropSources": [
+    {
+     "content": "Verisium",
+     "evidence": [
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyVerisiumOreUniqueStolvarheim",
+   "kind": "exchange",
+   "scoutCategory": "verisium",
+   "scoutApiId": "warding-starlit-ore",
+   "ninjaType": "Verisium",
+   "tradable": true
+  },
+  "Wraeclast Besieged": {
+   "name": "Wraeclast Besieged",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-unique"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Breach Tablet",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "map",
+   "baseType": "Breach Precursor Tablet",
+   "tradable": true
+  },
+  "Xoph's Catalyst": {
+   "name": "Xoph's Catalyst",
+   "dropSources": [
+    {
+     "content": "Breach",
+     "evidence": [
+      "poe2db-item",
+      "scout-category",
+      "ninja-type"
+     ],
+     "confidence": "high"
+    }
+   ],
+   "metadataId": "Metadata/Items/Currency/CurrencyJewelleryQualityFire",
+   "kind": "exchange",
+   "scoutCategory": "breach",
+   "scoutApiId": "xophs-catalyst",
+   "ninjaType": "Breach",
+   "tradable": true
+  },
+  "Zaida's Longevity": {
+   "name": "Zaida's Longevity",
+   "dropSources": [
+    {
+     "content": "Sekhemas",
+     "evidence": [
+      "poe2db-boss"
+     ],
+     "boss": "Zarokh, the Temporal",
+     "confidence": "high"
+    }
+   ],
+   "typeLine": "Ring",
+   "metadataId": null,
+   "kind": "unique",
+   "scoutCategory": "accessory",
+   "baseType": "Ring",
+   "tradable": true
+  }
+ }
+}

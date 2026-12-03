@@ -34,6 +34,14 @@ jobs:
         id: data
         run: |
           node scripts/update-game-data.mjs
+          # content -> item mapping + tablet stats (poe2db / POE2 Scout / poe.ninja). Never fails the job:
+          # a blocked source keeps the previous data and is listed as stale / missingPages.
+          node scripts/update-content-data.mjs || echo "::warning::update-content-data failed; previous content data kept"
+          {
+            echo 'content<<EOF_CONTENT'
+            node scripts/content-pr-summary.mjs
+            echo 'EOF_CONTENT'
+          } >> "$GITHUB_OUTPUT"
           echo "version=$(node -p "require('./data/game-data.json').gameVersion")" >> "$GITHUB_OUTPUT"
           {
             echo 'diff<<EOF_DIFF'
@@ -63,10 +71,15 @@ jobs:
             **Tablet ที่ต่างจาก `tablet-catalog.js` (ต้องตรวจด้วยคน):**
             ${{ steps.data.outputs.diff || '- ไม่มี' }}
 
+            **Content → ไอเทม และ Tablet stats** (`data/content-items.generated.json`, `data/tablet-stats.generated.json`, `data/content-diff.json`):
+            ${{ steps.data.outputs.content }}
+
             ก่อน merge:
             - [ ] เปิด Vercel preview ของ PR นี้ เช็คราคา/ชื่อ currency และ badge เวอร์ชันข้อมูล
             - [ ] ถ้า tablet ต่าง: แก้ `tablet-catalog.js` ตาม `data/tablet-diff.json` (ทำมือ ไม่ auto)
             - [ ] trade2 stats ไม่อัปเดตจาก GitHub (pathofexile.com บล็อก IP datacenter) — รัน `npm run data:update` บนเครื่องบ้านถ้าต้องการ
+            - [ ] ถ้า poe2db บล็อก runner (มี stale / HTTP 403 ข้างบน) — รัน `npm run data:update` บนเครื่องบ้านแล้ว push เข้า branch นี้
+            - [ ] ไอเทมที่ย้าย content / หมวดเทรดที่ไม่ตรง content: เช็คหน้า content ใน preview
 
             PR นี้ไม่ merge อัตโนมัติ
 

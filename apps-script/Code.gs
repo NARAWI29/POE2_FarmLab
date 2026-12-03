@@ -8,12 +8,17 @@
  * Writes ONLY the input columns: Farming Log A-K (L Net / M Div per hour / N ROI are
  * ARRAYFORMULAs in row 1) and Price History A-F (G Spread / H Agreed price are formulas).
  * There is no secret: the /exec URL is the capability. Guards: strict schema, formula
- * injection escape, per-hour row limit, duplicate id check, document lock.
+ * injection escape, per-hour row limit, duplicate id check, script lock.
  */
 var CONFIG = {
   'farming-log': { sheet: 'Farming Log', width: 11, numeric: [3, 4, 5, 6, 7, 8, 9] },
   'price-history': { sheet: 'Price History', width: 6, numeric: [3, 4, 5] },
 };
+// Standalone script (created at script.google.com instead of Extensions → Apps Script):
+// put the spreadsheet id here. Leave empty for a script bound to the Sheet.
+var SHEET_ID = '';
+function book_() { return SHEET_ID ? SpreadsheetApp.openById(SHEET_ID) : SpreadsheetApp.getActive(); }
+
 var MAX_ROWS_PER_REQUEST = 200;
 var MAX_ROWS_PER_HOUR = 500;
 var MAX_CELL = 2000;
@@ -33,7 +38,7 @@ function doPost(e) {
     var clean = rows.map(function (row) { return cleanRow_(row, cfg); });
     var id = String(body.id || '').slice(0, 120);
 
-    var lock = LockService.getDocumentLock();
+    var lock = LockService.getScriptLock();
     lock.waitLock(20000);
     try {
       var props = PropertiesService.getScriptProperties();
@@ -45,7 +50,7 @@ function doPost(e) {
       var used = Number(props.getProperty('rows:' + hour) || 0);
       if (used + clean.length > MAX_ROWS_PER_HOUR) return json_({ ok: false, error: 'rate limit: too many rows this hour' });
 
-      var sheet = SpreadsheetApp.getActive().getSheetByName(cfg.sheet);
+      var sheet = book_().getSheetByName(cfg.sheet);
       if (!sheet) return json_({ ok: false, error: 'missing tab ' + cfg.sheet });
       var start = firstEmptyRow_(sheet);
       sheet.getRange(start, 1, clean.length, cfg.width).setValues(clean);

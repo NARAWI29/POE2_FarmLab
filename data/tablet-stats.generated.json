@@ -1,0 +1,3059 @@
+{
+ "generatedAt": "2026-12-03T03:02:18.140Z",
+ "gameVersion": "0.5.5.10",
+ "source": "repoe-fork/poe2 mods (domain=tablet) + poe2db unique tablets",
+ "bases": [
+  {
+   "name": "Breach Tablet",
+   "content": "Breach",
+   "metadataId": "Metadata/Items/TowerAugment/BreachAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_breach",
+   "implicit": [
+    "Adds an Otherworldy Breach to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Expedition Tablet",
+   "content": "Expedition",
+   "metadataId": "Metadata/Items/TowerAugment/ExpeditionAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_expedition",
+   "implicit": [
+    "Adds a Kalguuran Expedition to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Delirium Tablet",
+   "content": "Delirium",
+   "metadataId": "Metadata/Items/TowerAugment/DeliriumAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_delirium",
+   "implicit": [
+    "Adds a Mirror of Delirium to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Ritual Tablet",
+   "content": "Ritual",
+   "metadataId": "Metadata/Items/TowerAugment/RitualAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_ritual",
+   "implicit": [
+    "Adds Ritual Altars to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Irradiated Tablet",
+   "content": "Irradiated",
+   "metadataId": "Metadata/Items/TowerAugment/GenericAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_generic",
+   "implicit": [
+    "Adds Irradiated to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Overseer Tablet",
+   "content": "Overseer",
+   "metadataId": "Metadata/Items/TowerAugment/MapBossAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_map_boss",
+   "implicit": [
+    "Empowers the Map Boss of a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Abyss Tablet",
+   "content": "Abyss",
+   "metadataId": "Metadata/Items/TowerAugment/AbyssAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_abyss",
+   "implicit": [
+    "Adds Abysses to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  },
+  {
+   "name": "Temple Tablet",
+   "content": "Temple",
+   "metadataId": "Metadata/Items/TowerAugment/IncursionAugment",
+   "dropLevel": 65,
+   "typeTag": "tower_augment_incursion",
+   "implicit": [
+    "Adds Vaal Beacons to a Map / 10 uses remaining"
+   ],
+   "uses": 10
+  }
+ ],
+ "mods": {
+  "prefix": [
+   {
+    "gameId": "TowerAdditionalAzmeriWisp1",
+    "group": "MapAdditionalAzmeriWisp",
+    "type": "MapAdditionalAzmeriWisp",
+    "requiredLevel": 1,
+    "text": "Map contains 1 additional Azmeri Spirit",
+    "stats": [
+     {
+      "id": "map_spawn_extra_torment_spirits",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_item_drop_rarity_+%",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerRareChestCount1",
+    "group": "MapAdditionalChests",
+    "type": "MapRareChestCount",
+    "requiredLevel": 1,
+    "text": "Map contains (2-3) additional Rare Chests",
+    "stats": [
+     {
+      "id": "map_addtional_rare_chest_amount",
+      "min": 2,
+      "max": 3
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalEssence1",
+    "group": "MapAdditionalEssence",
+    "type": "MapAdditionalEssence",
+    "requiredLevel": 1,
+    "text": "Map contains an additional Essence",
+    "stats": [
+     {
+      "id": "map_extra_monoliths",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_item_drop_rarity_+%",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalExile1",
+    "group": "MapAdditionalExile",
+    "type": "MapAdditionalExile",
+    "requiredLevel": 1,
+    "text": "Map is inhabited by 1 additional Rogue Exile",
+    "stats": [
+     {
+      "id": "map_spawn_extra_exiles",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_item_drop_rarity_+%",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalStoneCircle",
+    "group": "MapAdditionalStoneCircle",
+    "type": "MapAdditionalStoneCircle",
+    "requiredLevel": 1,
+    "text": "Map contains an additional Summoning Circle",
+    "stats": [
+     {
+      "id": "map_num_extra_stone_circles",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerDroppedGoldIncrease1",
+    "group": "MapDroppedGoldIncrease",
+    "type": "MapDroppedGoldIncrease",
+    "requiredLevel": 1,
+    "text": "(25-35)% increased Gold found in Map",
+    "stats": [
+     {
+      "id": "map_extra_gold_piles_chance_%",
+      "min": 25,
+      "max": 35
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerDroppedItemRarityIncrease1",
+    "group": "MapDroppedItemRarityIncrease",
+    "type": "MapDroppedItemRarityIncrease",
+    "requiredLevel": 1,
+    "text": "(8-12)% increased Rarity of Items found in Map",
+    "stats": [
+     {
+      "id": "map_item_drop_rarity_+%",
+      "min": 8,
+      "max": 12
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerExperienceGainIncrease1",
+    "group": "MapExperienceGainIncrease",
+    "type": "MapExperienceGainIncrease",
+    "requiredLevel": 1,
+    "text": "(12-18)% increased Experience gain in Map",
+    "stats": [
+     {
+      "id": "map_experience_gain_+%",
+      "min": 12,
+      "max": 18
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMagicPackIncrease1",
+    "group": "MapMagicPackIncrease",
+    "type": "MapMagicPackIncrease",
+    "requiredLevel": 1,
+    "text": "Map has (30-40)% increased Magic Monsters",
+    "stats": [
+     {
+      "id": "map_number_of_magic_packs_+%",
+      "min": 30,
+      "max": 40
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMonsterEffectiveness1",
+    "group": "MapMonsterEffectiveness",
+    "type": "MapMonsterEffectiveness",
+    "requiredLevel": 1,
+    "text": "Monsters have (10-15)% increased Effectiveness",
+    "stats": [
+     {
+      "id": "map_monster_potency_+%",
+      "min": 10,
+      "max": 15
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMonsterRarityIncrease1",
+    "group": "MapMonsterRarityIncrease",
+    "type": "MapMonsterRarityIncrease",
+    "requiredLevel": 1,
+    "text": "Map has (15-20)% increased Monster Rarity",
+    "stats": [
+     {
+      "id": "map_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+      "min": 15,
+      "max": 20
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerPackSizeIncrease1",
+    "group": "MapPackSizeIncrease",
+    "type": "MapPackSizeIncrease",
+    "requiredLevel": 1,
+    "text": "(5-7)% increased Pack Size in Map",
+    "stats": [
+     {
+      "id": "map_pack_size_+%",
+      "min": 5,
+      "max": 7
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerRarePackIncrease1",
+    "group": "MapRarePackIncrease",
+    "type": "MapRarePackIncrease",
+    "requiredLevel": 1,
+    "text": "Map has (25-35)% increased number of Rare Monsters",
+    "stats": [
+     {
+      "id": "map_number_of_rare_packs_+%",
+      "min": 25,
+      "max": 35
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   }
+  ],
+  "suffix": [
+   {
+    "gameId": "TowerAbyss4AdditionalChance",
+    "group": "Abyss4AdditionalChance",
+    "type": "Abyss4AdditionalChance",
+    "requiredLevel": 1,
+    "text": "Map has (20-40)% chance to contain four additional Abysses",
+    "stats": [
+     {
+      "id": "map_chance_for_4_additional_abysses_%",
+      "min": 20,
+      "max": 40
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssAdditionalChance",
+    "group": "AbyssAdditionalChance",
+    "type": "AbyssAdditionalChance",
+    "requiredLevel": 1,
+    "text": "Map contains an additional Abyss",
+    "stats": [
+     {
+      "id": "map_num_extra_abysses",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssDepthsChance",
+    "group": "AbyssDepthsChance",
+    "type": "AbyssDepthsChance",
+    "requiredLevel": 1,
+    "text": "Abysses in Map have (10-20)% increased chance to lead to an Abyssal Depths",
+    "stats": [
+     {
+      "id": "map_abyss_depths_chance_+%",
+      "min": 10,
+      "max": 20
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssEffectivenessPerChasm",
+    "group": "AbyssEnhancedMonstersPerChasm",
+    "type": "AbyssEffectivenessPerChasm",
+    "requiredLevel": 1,
+    "text": "Abyssal Monsters have (8-12)% increased Effectiveness for each closed Pit, up to 100%",
+    "stats": [
+     {
+      "id": "map_abyss_monster_potency_+%_per_chasm_closed",
+      "min": 8,
+      "max": 12
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssExtraModifiers",
+    "group": "AbyssExtraModifiers",
+    "type": "AbyssExtraModifiers",
+    "requiredLevel": 1,
+    "text": "(20-30)% increased chance for Abyssal monsters in Map to have Abyssal Modifiers",
+    "stats": [
+     {
+      "id": "map_abyss_monster_abyssal_modifier_chance_+%",
+      "min": 20,
+      "max": 30
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssExtraTickets",
+    "group": "AbyssExtraTickets",
+    "type": "AbyssExtraTickets",
+    "requiredLevel": 1,
+    "text": "(20-30)% increased chance for Desecrated Currency from Abysses in Map",
+    "stats": [
+     {
+      "id": "map_abyss_ticket_chance_+%",
+      "min": 20,
+      "max": 30
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssIncreasedRewards",
+    "group": "AbyssIncreasedRewards",
+    "type": "AbyssIncreasedRewards",
+    "requiredLevel": 1,
+    "text": "Abyss Pits in Map are twice as likely to have Rewards",
+    "stats": [
+     {
+      "id": "map_abyss_no_reward_chance_+%",
+      "min": -50,
+      "max": -50
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssMonsterIncrease",
+    "group": "AbyssMonsterIncrease",
+    "type": "AbyssMonsterIncrease",
+    "requiredLevel": 1,
+    "text": "Abysses in Map spawn (20-30)% increased Monsters",
+    "stats": [
+     {
+      "id": "map_abyss_monster_spawn_amount_+%",
+      "min": 20,
+      "max": 30
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerAbyssRareMonsterIncrease",
+    "group": "AbyssRareMonsterIncrease",
+    "type": "AbyssRareMonsterIncrease",
+    "requiredLevel": 1,
+    "text": "(2-3) additional Rare Monsters are spawned from Abysses in Map",
+    "stats": [
+     {
+      "id": "map_abyss_num_additional_rare_monsters",
+      "min": 2,
+      "max": 3
+     },
+     {
+      "id": "abyss_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Abyss"
+    ],
+    "weights": {
+     "Abyss": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachAdditionalRares",
+    "group": "BreachAdditionalRares",
+    "type": "BreachAdditionalRares",
+    "requiredLevel": 1,
+    "text": "Unstable Breaches in Map spawn (1-2) additional Rare Monsters when Stabilised",
+    "stats": [
+     {
+      "id": "map_unstable_breach_enrage_x_additional_rare_monsters",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachBossChance",
+    "group": "BreachBossChance",
+    "type": "BreachBossChance",
+    "requiredLevel": 1,
+    "text": "Unstable Breaches in Map have (20-50)% increased chance to contain Vruun, Marshal of Xesht",
+    "stats": [
+     {
+      "id": "map_chance_for_breaches_to_contain_boss_+%",
+      "min": 20,
+      "max": 50
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachHivebloodQuantity",
+    "group": "BreachHivebloodQuantity",
+    "type": "BreachHivebloodQuantity",
+    "requiredLevel": 1,
+    "text": "(30-60)% increased Quantity of Hiveblood found in Map",
+    "stats": [
+     {
+      "id": "map_breach_hiveblood_quantity_+%",
+      "min": 30,
+      "max": 60
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachMonsterQuantity",
+    "group": "BreachMonsterQuantity",
+    "type": "BreachMonsterQuantity",
+    "requiredLevel": 1,
+    "text": "Breaches in Map have (5-15)% increased Pack Size",
+    "stats": [
+     {
+      "id": "map_breach_monster_quantity_+%",
+      "min": 5,
+      "max": 15
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachRareMonsterPotency",
+    "group": "BreachRareMonsterPotency",
+    "type": "BreachRareMonsterPotency",
+    "requiredLevel": 1,
+    "text": "(5-20)% increased Effectiveness of Rare Breach Monsters in Map",
+    "stats": [
+     {
+      "id": "map_breach_rare_monster_potency_+%",
+      "min": 5,
+      "max": 20
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachWombgiftLevelChance",
+    "group": "BreachWombgiftLevelChance",
+    "type": "BreachWombgiftLevelChance",
+    "requiredLevel": 1,
+    "text": "Wombgifts have (10-30)% chance to drop one Level higher in Map",
+    "stats": [
+     {
+      "id": "map_breach_wombgift_additional_item_level_chance_%",
+      "min": 10,
+      "max": 30
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerBreachWombgiftQuantity",
+    "group": "BreachWombgiftQuantity",
+    "type": "BreachWombgiftQuantity",
+    "requiredLevel": 1,
+    "text": "(30-60)% increased Quantity of Wombgifts found in Map",
+    "stats": [
+     {
+      "id": "map_breach_wombgift_quantity_+%",
+      "min": 30,
+      "max": 60
+     },
+     {
+      "id": "breach_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Breach"
+    ],
+    "weights": {
+     "Breach": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumAdditionalShardsChance",
+    "group": "DeliriumAdditionalShardsChance",
+    "type": "DeliriumAdditionalShardsChance",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map spawns (12-26)% increased Mirror Shards",
+    "stats": [
+     {
+      "id": "map_delirium_special_event_all_chance_+%",
+      "min": 12,
+      "max": 26
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumBossChance",
+    "group": "DeliriumBossChance",
+    "type": "DeliriumBossChance",
+    "requiredLevel": 1,
+    "text": "Delirium Encounters in Map are (15-30)% more likely to spawn Unique Bosses",
+    "stats": [
+     {
+      "id": "map_affliction_encounter_boss_chance_+%",
+      "min": 15,
+      "max": 30
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumDifficultyIncrease",
+    "group": "DeliriumDifficultyIncrease",
+    "type": "DeliriumDifficultyIncrease",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map applies (15-30)% increased Deliriousness to Players",
+    "stats": [
+     {
+      "id": "map_affliction_encounter_monster_depth_+%",
+      "min": 15,
+      "max": 30
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumDoodadsIncrease",
+    "group": "DeliriumDoodadsIncrease",
+    "type": "DeliriumDoodadsIncrease",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map spawns (15-30)% increased Fracturing Mirrors",
+    "stats": [
+     {
+      "id": "map_delirium_doodads_+%_final",
+      "min": 15,
+      "max": 30
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumFogDissipationDelayNew",
+    "group": "DeliriumFogDissipationDelay",
+    "type": "DeliriumFogDissipationDelayNew",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map lasts (6-12) additional seconds before dissipating",
+    "stats": [
+     {
+      "id": "map_affliction_secondary_wave_delay_seconds_+",
+      "min": 6,
+      "max": 12
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumFogPersistence",
+    "group": "DeliriumFogPersistence",
+    "type": "DeliriumFogPersistence",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map dissipates (30-20)% slower",
+    "stats": [
+     {
+      "id": "map_affliction_secondary_wave_acceleration_+%",
+      "min": -30,
+      "max": -20
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumMonsterSplinterIncrease",
+    "group": "DeliriumMonsterSplinterIncrease",
+    "type": "DeliriumMonsterSplinterIncrease",
+    "requiredLevel": 1,
+    "text": "(15-30)% increased Stack size of Simulacrum Splinters found in Map",
+    "stats": [
+     {
+      "id": "map_delirium_splinter_stack_size_+%",
+      "min": 15,
+      "max": 30
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumPackSizeIncrease",
+    "group": "DeliriumPackSizeIncrease",
+    "type": "DeliriumPackSizeIncrease",
+    "requiredLevel": 1,
+    "text": "Delirium Monsters in Map have (15-30)% increased Pack Size",
+    "stats": [
+     {
+      "id": "map_affliction_pack_size_+%",
+      "min": 15,
+      "max": 30
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerDeliriumRareMonsterPause",
+    "group": "DeliriumRareMonsterPause",
+    "type": "DeliriumRareMonsterPause",
+    "requiredLevel": 1,
+    "text": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for (3-5) seconds",
+    "stats": [
+     {
+      "id": "map_killing_rare_monsters_pauses_delirium_mirror_timer_for_x_seconds",
+      "min": 3,
+      "max": 5
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Delirium"
+    ],
+    "weights": {
+     "Delirium": 1
+    }
+   },
+   {
+    "gameId": "TowerExpedition2RunicModPassoverChance",
+    "group": "Expedition2RunicModPassoverChance",
+    "type": "Expedition2RunicModPassoverChance",
+    "requiredLevel": 1,
+    "text": "Verisium Remnants have +(25-35)% chance to add an additional Runic Modifier in Map",
+    "stats": [
+     {
+      "id": "map_expedition_remnants_pass_2_runic_modifiers_chance_%",
+      "min": 25,
+      "max": 35
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionAdditionalSentinels",
+    "group": "ExpeditionAdditionalSentinels",
+    "type": "ExpeditionAdditionalSentinels",
+    "requiredLevel": 1,
+    "text": "Expeditions contain (1-2) Additional Verisium Sentries in Map",
+    "stats": [
+     {
+      "id": "map_expedition_num_sentinels_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionBuriedStrongboxes",
+    "group": "ExpeditionBuriedStrongboxes",
+    "type": "ExpeditionBuriedStrongboxes",
+    "requiredLevel": 1,
+    "text": "Expeditions contain (1-2) buried Strongboxes in Map",
+    "stats": [
+     {
+      "id": "map_expedition_num_buried_strongboxes_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionChanceForTwinnedElites",
+    "group": "ExpeditionChanceForTwinnedElites",
+    "type": "ExpeditionChanceForTwinnedElites",
+    "requiredLevel": 1,
+    "text": "Expeditions have +(30-40)% Surpassing chance to Duplicate Runic Monsters in Map",
+    "stats": [
+     {
+      "id": "map_expedition_twinned_elites_surpassing_chance_%",
+      "min": 30,
+      "max": 40
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionChanceForVerisiumRemnant",
+    "group": "ExpeditionChanceForVerisiumRemnant",
+    "type": "ExpeditionChanceForVerisiumRemnant",
+    "requiredLevel": 1,
+    "text": "Expeditions have +(30-40)% Surpassing chance to contain an additional Verisium Remnant",
+    "stats": [
+     {
+      "id": "map_expedition_remnants_surpassing_chance_%",
+      "min": 30,
+      "max": 40
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionExplosionRadius",
+    "group": "ExpeditionExplosionRadius",
+    "type": "ExpeditionExplosionRadius",
+    "requiredLevel": 1,
+    "text": "(5-10)% increased Expedition Explosive Area of Effect in Map",
+    "stats": [
+     {
+      "id": "map_expedition_explosion_area_of_effect_+%",
+      "min": 5,
+      "max": 10
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionFrozenBosses",
+    "group": "ExpeditionFrozenBosses",
+    "type": "ExpeditionFrozenBosses",
+    "requiredLevel": 1,
+    "text": "Expeditions contain (1-2) Additional Bosses encased in ice in Map",
+    "stats": [
+     {
+      "id": "map_expedition_num_frozen_bosses_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionIncreasedMonsterRarity",
+    "group": "ExpeditionIncreasedMonsterRarity",
+    "type": "ExpeditionIncreasedMonsterRarity",
+    "requiredLevel": 1,
+    "text": "(15-25)% increased Expedition Monster Rarity in Map",
+    "stats": [
+     {
+      "id": "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+      "min": 15,
+      "max": 25
+     },
+     {
+      "id": "expedition_elite_pack_size_+%",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionIncreasedVerisium",
+    "group": "ExpeditionIncreasedVerisium",
+    "type": "ExpeditionIncreasedVerisium",
+    "requiredLevel": 1,
+    "text": "Monsters from Verisium Remnants drop (15-25)% increased Verisium",
+    "stats": [
+     {
+      "id": "map_verisium_stack_size_+%",
+      "min": 15,
+      "max": 25
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionLogbookIncrease",
+    "group": "ExpeditionLogbookIncrease",
+    "type": "ExpeditionLogbookIncrease",
+    "requiredLevel": 1,
+    "text": "(15-25)% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
+    "stats": [
+     {
+      "id": "expedition_monsters_logbook_chance_+%",
+      "min": 15,
+      "max": 25
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionRunicMonsters",
+    "group": "ExpeditionRunicMonsters",
+    "type": "ExpeditionRunicMonsters",
+    "requiredLevel": 1,
+    "text": "Map contains (15-25)% increased number of Runic Monster Markers",
+    "stats": [
+     {
+      "id": "map_expedition_elite_marker_count_+%",
+      "min": 15,
+      "max": 25
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionUnearthedRares",
+    "group": "ExpeditionUnearthedRares",
+    "type": "ExpeditionUnearthedRares",
+    "requiredLevel": 1,
+    "text": "The first (1-2) unearthed Runic Monsters will be Rare Monsters in Map",
+    "stats": [
+     {
+      "id": "map_expedition_first_X_unearthed_runic_monsters_are_rare",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerExpeditionVaalRemnants",
+    "group": "ExpeditionVaalRemnants",
+    "type": "ExpeditionVaalRemnants",
+    "requiredLevel": 1,
+    "text": "Expeditions contain (1-2) Vaal Relics in Map",
+    "stats": [
+     {
+      "id": "map_expedition_num_vaal_relics_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "expedition_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Expedition"
+    ],
+    "weights": {
+     "Expedition": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionBossChance",
+    "group": "IncursionBossChance",
+    "type": "IncursionBossChance",
+    "requiredLevel": 1,
+    "text": "(10-25)% chance to add a Vaal Beacon Unique Monster to the Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_boss_added_to_area_chance_%",
+      "min": 10,
+      "max": 25
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionExtraPacks",
+    "group": "IncursionExtraPacks",
+    "type": "IncursionExtraPacks",
+    "requiredLevel": 1,
+    "text": "1 extra pack of Monsters around Vaal Beacons in Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_extra_packs_+",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionExtraPacksChance",
+    "group": "IncursionExtraPacks",
+    "type": "IncursionExtraPacksChance",
+    "requiredLevel": 1,
+    "text": "(30-60)% chance for an extra packs of Monsters around Vaal Beacons in Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+      "min": 30,
+      "max": 60
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionPackSize",
+    "group": "IncursionPackSize",
+    "type": "IncursionPackSize",
+    "requiredLevel": 1,
+    "text": "(10-30)% increased Pack Size for Monsters around Vaal Beacons in Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_pack_size_+%",
+      "min": 10,
+      "max": 30
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionRareChestChance",
+    "group": "IncursionRareChestChance",
+    "type": "IncursionRareChestChance",
+    "requiredLevel": 1,
+    "text": "(30-60)% increased chance Vaal Beacon Chests are Rare in Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_chest_rare_chance_+%",
+      "min": 30,
+      "max": 60
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionSecondaryEncounters",
+    "group": "IncursionSecondaryEncounters",
+    "type": "IncursionSecondaryEncounters",
+    "requiredLevel": 1,
+    "text": "(25-50)% increased chance Vaal Beacons summon additional Monsters in Map",
+    "stats": [
+     {
+      "id": "map_incursion_vaal_beacon_secondary_encounter_chance_+%",
+      "min": 25,
+      "max": 50
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerIncursionTokenChance",
+    "group": "IncursionTokenChance",
+    "type": "IncursionTokenChance",
+    "requiredLevel": 1,
+    "text": "(5-10)% chance to gain an additional Crystal from Vaal Beacons in Map",
+    "stats": [
+     {
+      "id": "map_incursion_token_chance_+%",
+      "min": 5,
+      "max": 10
+     },
+     {
+      "id": "incursion_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Temple"
+    ],
+    "weights": {
+     "Temple": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalEssenceChance",
+    "group": "MapAdditionalEssence",
+    "type": "MapAdditionalEssenceChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain Essences",
+    "stats": [
+     {
+      "id": "map_monolith_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalExileChance",
+    "group": "MapAdditionalExile",
+    "type": "MapAdditionalExileChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain Rogue Exiles",
+    "stats": [
+     {
+      "id": "map_rogue_exile_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMapAdditionalModifier",
+    "group": "MapAdditionalModifier",
+    "type": "MapAdditionalModifier",
+    "requiredLevel": 1,
+    "text": "Map has (1-2) additional random Modifiers",
+    "stats": [
+     {
+      "id": "map_number_of_additional_mods",
+      "min": 1,
+      "max": 2
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalShrineChance",
+    "group": "MapAdditionalShrine",
+    "type": "MapAdditionalShrineChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain Shrines",
+    "stats": [
+     {
+      "id": "map_shrine_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalShrine1",
+    "group": "MapAdditionalShrine",
+    "type": "MapAdditionalShrine",
+    "requiredLevel": 1,
+    "text": "Map contains an additional Shrine",
+    "stats": [
+     {
+      "id": "map_num_extra_shrines",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_pack_size_+%",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalSpiritChance",
+    "group": "MapAdditionalSpirit",
+    "type": "MapAdditionalSpiritChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain Azmeri Spirits",
+    "stats": [
+     {
+      "id": "map_tormented_spirit_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerStoneCircleChance",
+    "group": "MapAdditionalStoneCircle",
+    "type": "MapStoneCircleChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain a Summoning Circle",
+    "stats": [
+     {
+      "id": "map_stone_circle_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalStrongboxChance",
+    "group": "MapAdditionalStrongbox",
+    "type": "MapAdditionalStrongboxChance",
+    "requiredLevel": 1,
+    "text": "Map has (70-100)% increased chance to contain Strongboxes",
+    "stats": [
+     {
+      "id": "map_strongbox_chance_+%",
+      "min": 70,
+      "max": 100
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerAdditionalStrongbox1",
+    "group": "MapAdditionalStrongbox",
+    "type": "MapAdditionalStrongbox",
+    "requiredLevel": 1,
+    "text": "Map contains an additional Strongbox",
+    "stats": [
+     {
+      "id": "map_num_extra_strongboxes",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_pack_size_+%",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMapAdditionalUniqueMonsterModifier",
+    "group": "MapAdditionalUniqueMonsterModifier",
+    "type": "MapAdditionalUniqueMonsterModifier",
+    "requiredLevel": 1,
+    "text": "Unique Monsters have 1 additional Rare Modifier",
+    "stats": [
+     {
+      "id": "map_unique_monster_num_additional_modifiers",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossAdditionalEssence",
+    "group": "MapBossAdditionalEssence",
+    "type": "MapBossAdditionalEssence",
+    "requiredLevel": 1,
+    "text": "Map contains (1-2) additional Essences",
+    "stats": [
+     {
+      "id": "maps_with_powerful_bosses_additional_essence_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossAdditionalShrine",
+    "group": "MapBossAdditionalShrine",
+    "type": "MapBossAdditionalShrine",
+    "requiredLevel": 1,
+    "text": "Map contains (1-2) additional Shrines",
+    "stats": [
+     {
+      "id": "maps_with_powerful_bosses_additional_shrine_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossAdditionalSpirit",
+    "group": "MapBossAdditionalSpirit",
+    "type": "MapBossAdditionalSpirit",
+    "requiredLevel": 1,
+    "text": "Map contains (1-2) additional Azmeri Spirits",
+    "stats": [
+     {
+      "id": "maps_with_powerful_bosses_additional_spirit_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossAdditionalStrongbox",
+    "group": "MapBossAdditionalStrongbox",
+    "type": "MapBossAdditionalStrongbox",
+    "requiredLevel": 1,
+    "text": "Map contains (1-2) additional Strongboxes",
+    "stats": [
+     {
+      "id": "maps_with_powerful_bosses_additional_strongbox_+",
+      "min": 1,
+      "max": 2
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossExperience",
+    "group": "MapBossExperience",
+    "type": "MapBossExperience",
+    "requiredLevel": 1,
+    "text": "Map Bosses grant (40-80)% increased Experience",
+    "stats": [
+     {
+      "id": "map_boss_experience_+%_final",
+      "min": 40,
+      "max": 80
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossQuantity",
+    "group": "MapBossQuantity",
+    "type": "MapBossQuantity",
+    "requiredLevel": 1,
+    "text": "(13-20)% increased Quantity of Items dropped by Map Bosses",
+    "stats": [
+     {
+      "id": "map_boss_dropped_item_quantity_+%",
+      "min": 13,
+      "max": 20
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossRarity",
+    "group": "MapBossRarity",
+    "type": "MapBossRarity",
+    "requiredLevel": 1,
+    "text": "(35-60)% increased Rarity of Items dropped by Map Bosses",
+    "stats": [
+     {
+      "id": "map_boss_item_rarity_+%",
+      "min": 35,
+      "max": 60
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapBossWaystoneChance",
+    "group": "MapBossWaystoneChance",
+    "type": "MapBossWaystoneChance",
+    "requiredLevel": 1,
+    "text": "(18-30)% increased Quantity of Waystones dropped by Map Bosses",
+    "stats": [
+     {
+      "id": "map_map_boss_bonus_map_drop_chance_+%",
+      "min": 18,
+      "max": 30
+     },
+     {
+      "id": "map_contains_powerful_map_boss",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Overseer"
+    ],
+    "weights": {
+     "Overseer": 1
+    }
+   },
+   {
+    "gameId": "TowerMapDroppedMapsIncrease",
+    "group": "MapDroppedMapsIncrease",
+    "type": "MapDroppedMapsIncrease",
+    "requiredLevel": 1,
+    "text": "(30-40)% increased Quantity of Waystones found in Map",
+    "stats": [
+     {
+      "id": "map_map_item_drop_chance_+%",
+      "min": 30,
+      "max": 40
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualAdditionalReroll",
+    "group": "RitualAdditionalReroll",
+    "type": "RitualAdditionalReroll",
+    "requiredLevel": 1,
+    "text": "Ritual Altars in Map allow rerolling Favours (1-3) additional times",
+    "stats": [
+     {
+      "id": "map_ritual_additional_reward_rerolls",
+      "min": 1,
+      "max": 3
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualChanceForNoCost",
+    "group": "RitualChanceForNoCost",
+    "type": "RitualChanceForNoCost",
+    "requiredLevel": 1,
+    "text": "Favours Rerolled at Ritual Altars in Map have (3-6)% chance to cost no Tribute",
+    "stats": [
+     {
+      "id": "map_ritual_offered_rewards_from_rerolls_have_permyriad_chance_to_cost_no_tribute",
+      "min": 300,
+      "max": 600
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualDeferCostIncrease",
+    "group": "RitualDeferCostIncrease",
+    "type": "RitualDeferCostIncrease",
+    "requiredLevel": 1,
+    "text": "Deferring Favours at Ritual Altars in Map costs (30-20)% reduced Tribute",
+    "stats": [
+     {
+      "id": "map_ritual_defer_reward_tribute_cost_+%",
+      "min": -30,
+      "max": -20
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualDeferSpeed",
+    "group": "RitualDeferSpeed",
+    "type": "RitualDeferSpeed",
+    "requiredLevel": 1,
+    "text": "Favours Deferred at Ritual Altars in Map reappear (25-40)% sooner",
+    "stats": [
+     {
+      "id": "map_ritual_deferred_rewards_are_offered_again_+%_sooner",
+      "min": 25,
+      "max": 40
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualMagicMonsters",
+    "group": "RitualMagicMonsters",
+    "type": "RitualMagicMonsters",
+    "requiredLevel": 1,
+    "text": "Revived Monsters from Ritual Altars in Map have (25-40)% increased chance to be Rare",
+    "stats": [
+     {
+      "id": "map_ritual_rare_monsters_+%",
+      "min": 25,
+      "max": 40
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualOmenChance",
+    "group": "RitualOmenChance",
+    "type": "RitualOmenChance",
+    "requiredLevel": 1,
+    "text": "Ritual Favours in Map have (35-70)% increased chance to be Omens",
+    "stats": [
+     {
+      "id": "map_ritual_omen_chance_+%",
+      "min": 35,
+      "max": 70
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualRareMonsters",
+    "group": "RitualRareMonsters",
+    "type": "RitualRareMonsters",
+    "requiredLevel": 1,
+    "text": "Revived Monsters from Ritual Altars in Map have (35-70)% increased chance to be Magic",
+    "stats": [
+     {
+      "id": "map_ritual_magic_monsters_+%",
+      "min": 35,
+      "max": 70
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualRerollCostIncrease",
+    "group": "RitualRerollCostIncrease",
+    "type": "RitualRerollCostIncrease",
+    "requiredLevel": 1,
+    "text": "Rerolling Favours at Ritual Altars in Map costs (30-20)% reduced Tribute",
+    "stats": [
+     {
+      "id": "map_ritual_rewards_reroll_cost_+%_final",
+      "min": -30,
+      "max": -20
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   },
+   {
+    "gameId": "TowerRitualTributeIncrease",
+    "group": "RitualTributeIncrease",
+    "type": "RitualTributeIncrease",
+    "requiredLevel": 1,
+    "text": "Monsters Sacrificed at Ritual Altars in Map grant (18-30)% increased Tribute",
+    "stats": [
+     {
+      "id": "map_ritual_tribute_+%",
+      "min": 18,
+      "max": 30
+     },
+     {
+      "id": "ritual_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [
+     "Ritual"
+    ],
+    "weights": {
+     "Ritual": 1
+    }
+   }
+  ],
+  "unique": [
+   {
+    "gameId": "TowerBreach3AdditionalChance",
+    "group": "Breach3AdditionalChance",
+    "type": "Breach3AdditionalChance",
+    "requiredLevel": 1,
+    "text": "Map has (6-10)% chance to contain three additional Breaches",
+    "stats": [
+     {
+      "id": "map_breach_%_chance_for_3_additional_breach",
+      "min": 6,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachAdditionalChance",
+    "group": "BreachAdditionalChance",
+    "type": "BreachAdditionalChance",
+    "requiredLevel": 1,
+    "text": "Map has (15-30)% chance to contain an additional Breach",
+    "stats": [
+     {
+      "id": "map_breach_%_chance_for_1_additional_breach",
+      "min": 15,
+      "max": 30
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachChestAdditional",
+    "group": "BreachChestAdditional",
+    "type": "BreachChestAdditional",
+    "requiredLevel": 1,
+    "text": "",
+    "stats": [
+     {
+      "id": "dummy_stat_display_nothing",
+      "min": 1,
+      "max": 3
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueBreachMinimumRadius",
+    "group": "BreachCloseTime",
+    "type": "BreachCloseTime",
+    "requiredLevel": 1,
+    "text": "Unstable Breaches in Map take 120 additional seconds to collapse after timer is filled",
+    "stats": [
+     {
+      "id": "map_unstable_breach_additional_x_seconds_before_collapse",
+      "min": 120,
+      "max": 120
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachDensityIncrease",
+    "group": "BreachDensityIncrease",
+    "type": "BreachDensityIncrease",
+    "requiredLevel": 1,
+    "text": "Breaches in Map have (5-10)% increased Pack Size",
+    "stats": [
+     {
+      "id": "map_breach_monster_quantity_+%",
+      "min": 5,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueTowerBreachDensityIncrease",
+    "group": "BreachDensityIncrease",
+    "type": "BreachDensityIncrease",
+    "requiredLevel": 1,
+    "text": "Breaches in Map have (-20-10)% increased Pack Size",
+    "stats": [
+     {
+      "id": "map_breach_monster_quantity_+%",
+      "min": -20,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueBreachHiveAdditionalWaves",
+    "group": "BreachHiveAdditionalWaves",
+    "type": "BreachHiveAdditionalWaves",
+    "requiredLevel": 1,
+    "text": "Breach Hives in Map have (2-5) additional waves of Hiveborn Monsters",
+    "stats": [
+     {
+      "id": "map_breach_hives_additional_waves_+",
+      "min": 2,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachMagicMonsterIncrease",
+    "group": "BreachMagicMonsterIncrease",
+    "type": "BreachMagicMonsterIncrease",
+    "requiredLevel": 1,
+    "text": "Breaches in Map spawn (40-70)% increased Magic Monsters",
+    "stats": [
+     {
+      "id": "map_breach_number_of_magic_packs_+%",
+      "min": 40,
+      "max": 70
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachMonsterSplinterIncrease",
+    "group": "BreachMonsterSplinterIncrease",
+    "type": "BreachMonsterSplinterIncrease",
+    "requiredLevel": 1,
+    "text": "(15-30)% increased Quantity of Breach Splinters dropped by Breach Monsters in Map",
+    "stats": [
+     {
+      "id": "map_breach_monster_splinter_quantity_+%",
+      "min": 15,
+      "max": 30
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachRareMonsterIncrease",
+    "group": "BreachRareMonsterIncrease",
+    "type": "BreachRareMonsterIncrease",
+    "requiredLevel": 1,
+    "text": "Breaches in Map spawn (1-2) additional Rare Monsters",
+    "stats": [
+     {
+      "id": "map_breach_X_additional_rare_monsters",
+      "min": 1,
+      "max": 2
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerBreachSpeedIncrease",
+    "group": "BreachSpeedIncrease",
+    "type": "BreachSpeedIncreaseAndMonsters",
+    "requiredLevel": 1,
+    "text": "Breaches in Map open and close (10-30)% faster / Breaches in Map have (3-8)% increased Pack Size",
+    "stats": [
+     {
+      "id": "map_breach_time_passed_+%",
+      "min": 10,
+      "max": 30
+     },
+     {
+      "id": "map_breach_monster_quantity_+%",
+      "min": 3,
+      "max": 8
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueBreachUnstableAdditionalRares",
+    "group": "BreachUnstableAdditionalRares",
+    "type": "BreachUnstableAdditionalRares",
+    "requiredLevel": 1,
+    "text": "Unstable Breaches in Map spawn (2-5) additional Rare Monsters when Stabilised",
+    "stats": [
+     {
+      "id": "map_unstable_breach_enrage_x_additional_rare_monsters",
+      "min": 2,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerDeliriumAdditionalRewardType",
+    "group": "DeliriumAdditionalRewardType",
+    "type": "DeliriumAdditionalRewardType",
+    "requiredLevel": 1,
+    "text": "",
+    "stats": [
+     {
+      "id": "dummy_stat_display_nothing",
+      "min": 8,
+      "max": 24
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueDeliriumDifficultyIncrease",
+    "group": "DeliriumDifficultyIncrease",
+    "type": "DeliriumDifficultyIncrease",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in Map applies (-10-10)% increased Deliriousness to Players",
+    "stats": [
+     {
+      "id": "map_affliction_encounter_monster_depth_+%",
+      "min": -10,
+      "max": 10
+     },
+     {
+      "id": "delirium_additional_core_league_level",
+      "min": 0,
+      "max": 0
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerDeliriumFogDissipationDelay",
+    "group": "DeliriumFogDissipationDelay",
+    "type": "DeliriumFogDissipationDelay",
+    "requiredLevel": 1,
+    "text": "",
+    "stats": [
+     {
+      "id": "dummy_stat_display_nothing",
+      "min": 3000,
+      "max": 6000
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerDeliriumRewardProgressIncrease",
+    "group": "DeliriumRewardProgressIncrease",
+    "type": "DeliriumRewardProgressIncrease",
+    "requiredLevel": 1,
+    "text": "",
+    "stats": [
+     {
+      "id": "dummy_stat_display_nothing",
+      "min": 15,
+      "max": 30
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerExpeditionArtifactIncrease",
+    "group": "ExpeditionArtifactIncrease",
+    "type": "ExpeditionArtifactIncrease",
+    "requiredLevel": 1,
+    "text": "(15-30)% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+    "stats": [
+     {
+      "id": "map_expedition_artifact_quantity_+%",
+      "min": 15,
+      "max": 30
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerExpeditionRelicIncrease",
+    "group": "ExpeditionRelicIncrease",
+    "type": "ExpeditionRelicIncrease",
+    "requiredLevel": 1,
+    "text": "Expeditions in Map have +(1-2) Remnants",
+    "stats": [
+     {
+      "id": "map_expedition_relics_+",
+      "min": 1,
+      "max": 2
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerExpeditionRelicModEffect",
+    "group": "ExpeditionRelicModEffect",
+    "type": "ExpeditionRelicModEffect",
+    "requiredLevel": 1,
+    "text": "(12-18)% increased Effect of Expedition Remnants in Map",
+    "stats": [
+     {
+      "id": "map_expedition_relic_mod_effect_+%",
+      "min": 12,
+      "max": 18
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueMapsAccessedWithoutConnection",
+    "group": "IrridiatedMaps",
+    "type": "MapsAccessedWithoutConnection",
+    "requiredLevel": 1,
+    "text": "Can only be applied to Precursor Tower Maps / Completing the Tower makes all nearby Maps accessible",
+    "stats": [
+     {
+      "id": "local_tablet_make_maps_in_radius_available",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueMapsAddIrridiationWhenCompleting",
+    "group": "IrridiatedMaps",
+    "type": "MapsAddIrridiationWhenCompleting",
+    "requiredLevel": 1,
+    "text": "If Map was not previously Irradiated, completing Map adds Irradiation instead",
+    "stats": [
+     {
+      "id": "map_add_irradiation_instead_of_completing",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueMapAbyssOverrun",
+    "group": "MapAbyssalOverrun",
+    "type": "MapAbyssalOverrun",
+    "requiredLevel": 1,
+    "text": "Map contains (14-18) additional Abysses / Map is overrun by the Abyssal",
+    "stats": [
+     {
+      "id": "map_abyss_overrun_extra_pits",
+      "min": 14,
+      "max": 18
+     },
+     {
+      "id": "map_abyss_overrun_no_monsters",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "id": "map_abyss_num_additional_rare_monsters",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_map_item_drop_chance_+%_final_from_map",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_pack_size_+%_final_from_map",
+      "min": 0,
+      "max": 0
+     },
+     {
+      "id": "map_abyss_tower_augment_quantity_+%_final_from_overrun_unique_tablet",
+      "min": -75,
+      "max": -75
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueMapBossAdditionalModifier",
+    "group": "MapAdditionalModifier",
+    "type": "MapBossAdditionalModifier",
+    "requiredLevel": 1,
+    "text": "Map Bosses have 1 additional Modifier",
+    "stats": [
+     {
+      "id": "map_unique_boss_num_additional_modifiers",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueMapBossPossession",
+    "group": "MapBossPossessed",
+    "type": "MapBossPossession",
+    "requiredLevel": 1,
+    "text": "Map Bosses are Hunted by Azmeri Spirits",
+    "stats": [
+     {
+      "id": "map_boss_is_possessed",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerDroppedItemQuantityIncrease1",
+    "group": "MapDroppedItemQuantityIncrease",
+    "type": "MapDroppedItemQuantityIncrease",
+    "requiredLevel": 1,
+    "text": "(4-10)% increased Quantity of Items found in Map",
+    "stats": [
+     {
+      "id": "map_item_drop_quantity_+%",
+      "min": 4,
+      "max": 10
+     }
+    ],
+    "appliesTo": [
+     "All"
+    ],
+    "weights": {
+     "default": 1
+    }
+   },
+   {
+    "gameId": "UniqueRitualTributeCostIncrease",
+    "group": "RitualTributeCostIncrease",
+    "type": "RitualTributeCostIncrease",
+    "requiredLevel": 1,
+    "text": "Favours at Ritual Altars in Area costs (10-15)% increased Tribute",
+    "stats": [
+     {
+      "id": "map_ritual_offered_and_defer_rewards_tribute_cost_+%",
+      "min": 10,
+      "max": 15
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddIrradiatedToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddIrradiatedToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Irradiated to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_irradiated_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddBreachToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddBreachToMaps",
+    "requiredLevel": 1,
+    "text": "Adds an Otherworldy Breach to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_breach_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddExpeditionToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddExpeditionToMaps",
+    "requiredLevel": 1,
+    "text": "Adds a Kalguuran Expedition to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_expedition_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddDeliriumToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddDeliriumToMaps",
+    "requiredLevel": 1,
+    "text": "Adds a Mirror of Delirium to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_delirium_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddRitualToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddRitualToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Ritual Altars to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_ritual_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddMapBossesToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddMapBossesToMaps",
+    "requiredLevel": 1,
+    "text": "Empowers the Map Boss of a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_map_bosses_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddAbyssToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddAbyssToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Abysses to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_abyss_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddIncursionToMapsImplicit",
+    "group": "TowerAddContent",
+    "type": "TowerAddIncursionToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Vaal Beacons to a Map / 10 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_incursion_to_X_maps",
+      "min": 10,
+      "max": 10
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddIrradiatedToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddIrradiatedToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Irradiated to a Map / 1 use remaining",
+    "stats": [
+     {
+      "id": "tower_add_irradiated_to_X_maps",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddBreachToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddBreachToMaps",
+    "requiredLevel": 1,
+    "text": "Adds an Otherworldy Breach to a Map / 5 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_breach_to_X_maps",
+      "min": 5,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddExpeditionToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddExpeditionToMaps",
+    "requiredLevel": 1,
+    "text": "Adds a Kalguuran Expedition to a Map / 5 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_expedition_to_X_maps",
+      "min": 5,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddDeliriumToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddDeliriumToMaps",
+    "requiredLevel": 1,
+    "text": "Adds a Mirror of Delirium to a Map / 5 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_delirium_to_X_maps",
+      "min": 5,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddRitualToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddRitualToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Ritual Altars to a Map / 5 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_ritual_to_X_maps",
+      "min": 5,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddMapBossesToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddMapBossesToMaps",
+    "requiredLevel": 1,
+    "text": "Empowers the Map Boss of a Map / 5 uses remaining",
+    "stats": [
+     {
+      "id": "tower_add_map_bosses_to_X_maps",
+      "min": 5,
+      "max": 5
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "TowerAddAbyssToMapsImplicitUnique",
+    "group": "TowerAddContent",
+    "type": "TowerAddAbyssToMaps",
+    "requiredLevel": 1,
+    "text": "Adds Abysses to a Map / 1 use remaining",
+    "stats": [
+     {
+      "id": "tower_add_abyss_to_X_maps",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueExpeditionExplosionRemovesLife",
+    "group": "TowerAddUniqueBonus",
+    "type": "ExpeditionExplosionRemovesLife",
+    "requiredLevel": 1,
+    "text": "Expedition Monsters in your Maps spawn with half of their Life missing",
+    "stats": [
+     {
+      "id": "map_expedition_monster_spawn_with_half_life",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueExpeditionTwinnedElites",
+    "group": "TowerAddUniqueBonus",
+    "type": "ExpeditionTwinnedElites",
+    "requiredLevel": 1,
+    "text": "Runic Monsters in your Maps are Duplicated",
+    "stats": [
+     {
+      "id": "map_expedition_twinned_elites",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueRitualUnlimitedRerolls",
+    "group": "TowerAddUniqueBonus",
+    "type": "RitualUnlimitedRerolls",
+    "requiredLevel": 1,
+    "text": "Can Reroll Favours at Ritual Altars in your Maps twice as many times",
+    "stats": [
+     {
+      "id": "map_ritual_unlimited_reward_rerolls",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   },
+   {
+    "gameId": "UniqueDeliriumEndlessFog",
+    "group": "TowerAddUniqueBonus",
+    "type": "DeliriumEndlessFog",
+    "requiredLevel": 1,
+    "text": "Delirium Fog in your Maps never dissipates",
+    "stats": [
+     {
+      "id": "map_delirium_fog_never_dissipates",
+      "min": 1,
+      "max": 1
+     }
+    ],
+    "appliesTo": [],
+    "weights": {}
+   }
+  ]
+ },
+ "uniqueTablets": [
+  {
+   "name": "Wraeclast Besieged",
+   "base": "Breach Tablet",
+   "content": "Breach",
+   "implicit": [
+    "Adds an Otherworldy Breach to a Map / 10 uses remaining"
+   ],
+   "explicit": [
+    "Breach Hives in Map have (2-5) additional waves of Hiveborn Monsters",
+    "Breaches in Map have (-10-20)% reduced Pack Size",
+    "Unstable Breaches in Map take 120 additional seconds to collapse after timer is filled",
+    "Unstable Breaches in Map spawn (2-5) additional Rare Monsters when Stabilised"
+   ],
+   "source": "https://poe2db.tw/us/Breach"
+  },
+  {
+   "name": "Clear Skies",
+   "base": "Delirium Tablet",
+   "content": "Delirium",
+   "implicit": [
+    "Adds a Mirror of Delirium to a Map / 10 uses remaining"
+   ],
+   "explicit": [
+    "Delirium Fog in your Maps never dissipates",
+    "Delirium Fog in Map applies (-10-10)% reduced Deliriousness to Players"
+   ],
+   "source": "https://poe2db.tw/us/Delirium"
+  },
+  {
+   "name": "Freedom of Faith",
+   "base": "Ritual Tablet",
+   "content": "Ritual",
+   "implicit": [
+    "Adds Ritual Altars to a Map / 10 uses remaining"
+   ],
+   "explicit": [
+    "Favours at Ritual Altars in Area costs (10-15)% increased Tribute",
+    "Can Reroll Favours at Ritual Altars in your Maps twice as many times"
+   ],
+   "source": "https://poe2db.tw/us/Ritual"
+  },
+  {
+   "name": "Unforeseen Consequences",
+   "base": "Abyss Tablet",
+   "content": "Abyss",
+   "implicit": [
+    "Adds Abysses to a Map / 1 uses remaining"
+   ],
+   "explicit": [
+    "Map contains (14-18) additional Abysses",
+    "Map is overrun by the Abyssal",
+    "map abyss tower augment quantity +% final from overrun unique tablet [-75]"
+   ],
+   "source": "https://poe2db.tw/us/Abyss"
+  },
+  {
+   "name": "The Grand Project",
+   "base": "Precursor Tablet",
+   "content": "Generic",
+   "implicit": [
+    "Adds Irradiated to a Map / 1 uses remaining"
+   ],
+   "explicit": [
+    "Can only be applied to Precursor Tower Maps / Completing the Tower makes all nearby Maps accessible"
+   ],
+   "source": "https://poe2db.tw/us/The_Grand_Project"
+  },
+  {
+   "name": "Visions of Paradise",
+   "base": "Precursor Tablet",
+   "content": "Generic",
+   "implicit": [
+    "Adds Irradiated to a Map / 1 uses remaining"
+   ],
+   "explicit": [
+    "If Map was not previously Irradiated, completing Map adds Irradiation instead"
+   ],
+   "source": "https://poe2db.tw/us/Visions_of_Paradise"
+  },
+  {
+   "name": "Cruel Hegemony",
+   "base": "Overseer Precursor Tablet",
+   "content": "Overseer",
+   "implicit": [
+    "Empowers the Map Boss of a Map / 10 uses remaining"
+   ],
+   "explicit": [
+    "Map Bosses have 1 additional Modifiers"
+   ],
+   "source": "https://poe2db.tw/us/Cruel_Hegemony"
+  },
+  {
+   "name": "Mastered Domain",
+   "base": "Irradiated Tablet",
+   "content": "Irradiated",
+   "implicit": [
+    "Adds Irradiated to a Map / 1 uses remaining"
+   ],
+   "explicit": [
+    "Map also counts as a Water Map"
+   ],
+   "source": "https://poe2db.tw/us/Mastered_Domain"
+  },
+  {
+   "name": "Season of the Hunt",
+   "base": "Overseer Precursor Tablet",
+   "content": "Overseer",
+   "implicit": [
+    "Empowers the Map Boss of a Map / 10 uses remaining"
+   ],
+   "explicit": [
+    "Map Bosses are Hunted by Azmeri Spirits"
+   ],
+   "source": "https://poe2db.tw/us/Season_of_the_Hunt"
+  }
+ ]
+}
