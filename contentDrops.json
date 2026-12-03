@@ -1,0 +1,225 @@
+{
+  "minimumExaltedValue": 0,
+  "currency": [
+    {
+      "itemId": "exalted-orb",
+      "name": "Exalted Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "divine-orb",
+      "name": "Divine Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "chaos-orb",
+      "name": "Chaos Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "greater-exalted-orb",
+      "name": "Greater Exalted Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "perfect-exalted-orb",
+      "name": "Perfect Exalted Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "greater-chaos-orb",
+      "name": "Greater Chaos Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "perfect-chaos-orb",
+      "name": "Perfect Chaos Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "orb-of-annulment",
+      "name": "Orb of Annulment",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "fracturing-orb",
+      "name": "Fracturing Orb",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "mirror-of-kalandra",
+      "name": "Mirror of Kalandra",
+      "category": "Currency",
+      "priceType": "Currency"
+    },
+    {
+      "itemId": "hinekora's-lock",
+      "name": "Hinekora's Lock",
+      "category": "Currency",
+      "priceType": "Currency"
+    }
+  ],
+  "contentTypes": {
+    "Ritual": [
+      {
+        "type": "exchange",
+        "category": "Omens",
+        "priceType": "Ritual",
+        "scoutCategory": "ritual"
+      }
+    ],
+    "Breach": [
+      {
+        "type": "exchange",
+        "category": "Catalysts",
+        "priceType": "Breach",
+        "scoutCategory": "breach"
+      }
+    ],
+    "Delirium": [
+      {
+        "type": "exchange",
+        "category": "Liquid Emotions",
+        "priceType": "Delirium",
+        "scoutCategory": "delirium"
+      }
+    ],
+    "Expedition": [
+      {
+        "type": "exchange",
+        "category": "Expedition",
+        "priceType": "Expedition",
+        "scoutCategory": "expedition"
+      }
+    ],
+    "Abyss": [
+      {
+        "type": "exchange",
+        "category": "Abyssal Bones",
+        "priceType": "Abyss",
+        "scoutCategory": "abyss"
+      }
+    ],
+    "Essence": [
+      {
+        "type": "exchange",
+        "category": "Essences",
+        "priceType": "Essences",
+        "scoutCategory": "essences"
+      }
+    ],
+    "Strongboxes": [],
+    "Azmeri Spirits": [],
+    "Rogue Exiles": [],
+    "Overseer": [],
+    "Irradiated": [],
+    "Temple": []
+  },
+  "tabletItems": [
+    { "type": "Wraeclast Besieged", "name": "Wraeclast Besieged Breach Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Clear Skies", "name": "Clear Skies Delirium Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Freedom of Faith", "name": "Freedom of Faith Ritual Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "The Grand Project", "name": "The Grand Project Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Visions of Paradise", "name": "Visions of Paradise Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Mastered Domain", "name": "Mastered Domain Irradiated Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Season of the Hunt", "name": "Season of the Hunt Overseer Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Cruel Hegemony", "name": "Cruel Hegemony Overseer Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 10 },
+    { "type": "Unforeseen Consequences", "name": "Unforeseen Consequences Abyss Precursor Tablet", "scoutCategory": "map", "usesPerTablet": 1 }
+  ],  "uniqueItems": {
+    "Ritual": [
+      {
+        "name": "Mageblood",
+        "scoutCategory": "accessory"
+      },
+      {
+        "name": "Headhunter",
+        "scoutCategory": "accessory"
+      }
+    ],
+    "Abyss": [
+      {
+        "name": "Darkness Enthroned",
+        "scoutCategory": "accessory"
+      },
+      {
+        "name": "Grip of Kulemak",
+        "scoutCategory": "accessory"
+      },
+      {
+        "name": "Heart of the Well",
+        "scoutCategory": "jewel"
+      },
+      {
+        "name": "The Unborn Lich",
+        "scoutCategory": "weapon"
+      },
+      {
+        "name": "Undying Hate",
+        "scoutCategory": "jewel"
+      }
+    ]
+  },
+  "minimumContentChaos": 10,
+  "extraItems": {
+    "Abyss": [
+      {
+        "name": "Kulemak's Invitation",
+        "type": "exchange",
+        "scoutCategory": "fragments"
+      },
+      {
+        "name": "Omen of Abyssal Echoes",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Sovereign",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Liege",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Blackblooded",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Putrefaction",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Light",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Sinistral Necromancy",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Dextral Necromancy",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      }
+    ]
+  },
+  "contentSources": {
+    "Abyss": "https://poe2db.tw/us/Abyss#AbyssItem",
+    "default": "https://poe2db.tw/us/"
+  }
+}
