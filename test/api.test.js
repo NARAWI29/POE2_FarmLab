@@ -39,6 +39,9 @@ test('league pick: official list ranked by exchange activity, scout fallback', (
   // Launch day: new league is official but has no exchange history yet -> still first in official order.
   const launch = leagues.pickLeague({ official: [{ id: 'Conquerors of Wraeclast' }, { id: 'Standard' }], activity: { Standard: 10 } });
   assert.equal(launch.league, 'Conquerors of Wraeclast');
+  // trade2 blocked (403 on Vercel): rank leagues straight from the official exchange snapshot.
+  const viaExchange = leagues.pickLeague({ official: [], activity: { Standard: 221, 'Runes of Aldur': 363, 'HC Forbidden Rites': 32, 'Forbidden Rites': 1042, 'THC IV Forbidden Rites (PL86433)': 2 }, scoutCurrent: 'Forbidden Rites' });
+  assert.deepEqual(viaExchange, { league: 'Forbidden Rites', method: 'ggg-exchange-activity', candidates: ['Forbidden Rites', 'Runes of Aldur'] });
   assert.equal(leagues.pickLeague({ official: [], scoutCurrent: 'X League' }).method, 'poe2scout-fallback');
   assert.equal(leagues.pickLeague({ official: [] }).league, null);
 });

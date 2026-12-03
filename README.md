@@ -31,7 +31,8 @@ Cache ยังอยู่ใน key `exile-farm-price-cache-v1` รูปแ�
 
 ## ลีก
 
-`/api/leagues`: รายชื่อ official จาก `pathofexile.com/api/trade2/data/leagues` → ตัด Standard / HC / SSF / Ruthless / private league → เรียงตามจำนวนตลาดที่มีการเทรดใน GGG exchange ชั่วโมงล่าสุด → ถ้า official ล่มใช้ POE2 Scout `IsCurrent` สำรอง
+`/api/leagues`: (1) รายชื่อ official จาก `pathofexile.com/api/trade2/data/leagues` เรียงตาม activity ใน GGG exchange → (2) ถ้า pathofexile.com ตอบ 403 (**เกิดจริงบน Vercel** — Cloudflare กัน IP datacenter) ใช้รายชื่อลีกที่มีการเทรดใน GGG exchange snapshot (official เหมือนกัน) → (3) POE2 Scout `IsCurrent` ทุกขั้นตัด Standard / HC / SSF / Ruthless / private league
+`api.pathofexile.com/leagues` ไม่ได้ใช้ เพราะถ้าไม่มี OAuth จะคืนแต่ลีก PoE1
 แถบบนทุกหน้ามีตัวเลือก **Auto / ลีกที่พบ / พิมพ์ชื่อเอง** (วันเปิดลีกถ้า third-party ยังไม่รู้จักลีกใหม่ ให้เลือกเอง)
 
 ## API (Vercel functions)
@@ -42,7 +43,7 @@ Cache ยังอยู่ใน key `exile-farm-price-cache-v1` รูปแ�
 | `/api/ggg-exchange?league=&hours=` | web.poecdn.com currency exchange (รวม N ชั่วโมง กรองเฉพาะลีก) | 15 นาที |
 | `/api/ninja?league=&type=` | poe.ninja (allowlist type) | 10 นาที |
 | `/api/leagues` | trade2 leagues + exchange activity + scout | 1 ชม. |
-| `/api/trade-stats` | trade2 data/stats (explicit) — `tablet-trade-stats.js` เป็น fallback | 1 วัน |
+| `/api/trade-stats` | trade2 data/stats (explicit) — บน Vercel ได้ 403 จึง fallback เป็น `data/tablet-trade-stats.generated.json` (pipeline) แล้วค่อย `tablet-trade-stats.js` | 1 วัน |
 
 ตั้ง `UPSTREAM_USER_AGENT` ใน Vercel env ได้ถ้าอยากใส่ contact ตามแนวทางของ GGG (ค่า default ไม่มีข้อมูลส่วนตัว)
 
@@ -73,6 +74,7 @@ npm run data:check    # exit 1 ถ้า data/ เก่ากว่าเวอ
 - `data/exchange-items.json` — Metadata id → ชื่อ (ใช้แปลง id ของ GGG exchange)
 - `data/tablet-mods.generated.json` — mod ของ Precursor Tablet จากไฟล์เกม (รูปแบบเดียวกับ `TABLET_CATALOG`)
 - `data/tablet-diff.json` — ส่วนที่ `tablet-catalog.js` ต่างจากไฟล์เกม (0.5.5.10: ต่างเฉพาะ common/Abyss/Temple บางบรรทัด)
+- `data/tablet-trade-stats.generated.json` — template → trade2 stat id (ดึงจาก pathofexile.com ตอนรัน pipeline บนเครื่องตัวเอง เพราะ Vercel โดนบล็อก) ไม่ทับ id เดิมด้วยการ match แบบหลวม
 
 ## Dev
 
@@ -91,11 +93,12 @@ npm run dev           # http://localhost:3000 (static + /api เหมือน 
 - [ ] `farm-core.js` `contents` / `types` และ `app.js` `CONTENT` ให้ตรงกับรายการ 1.0
 - [ ] `currency-units.js`: รายการ currency ที่แสดงเป็น Divine (Mirror, Hinekora's Lock, Perfect …) — ตรวจกับเรท 1.0
 - [ ] Metadata id ของ Divine/Exalted/Chaos ใน `lib/price-engine.js` (คาดว่าไม่เปลี่ยน แต่ต้องยืนยันกับ exchange ชั่วโมงแรกของลีก)
+- [ ] trade2 stat ที่ข้อความไม่ตรงแล้วใน 0.5 (ใช้ id static อยู่): Gold found in Map, 1 additional Summoning Circles, additional random Modifiers, Azmeri Spirit(s), 1 additional Abysses — ตรวจใหม่หลัง `npm run data:update` ของ 1.0
 - [ ] ชื่อลีก "Conquerors of Wraeclast" ใน trade2 leagues และ type/หมวดของ poe.ninja / POE2 Scout สำหรับลีกใหม่ (`NINJA_TYPE_CATEGORY`, allowlist ใน `api/ninja.js`)
 
 วันเปิดลีก:
 - [ ] ชั่วโมงแรกๆ GGG exchange มี volume น้อย → ราคาหลายตัวจะเป็น `single-source`/`warn` เป็นเรื่องปกติ; ถ้า third-party ยังไม่มีลีกใหม่ ให้เลือกลีกเองจากแถบบน
-- [ ] ตรวจว่า `/api/leagues` เลือก Conquerors of Wraeclast (ไม่ใช่ลีก event)
+- [ ] ตรวจว่า `/api/leagues` เลือก Conquerors of Wraeclast: บน Vercel ใช้ activity ใน GGG exchange ซึ่งชั่วโมงแรกของลีกใหม่อาจยังไม่มีข้อมูล (snapshot ออกทุกชั่วโมง) → ถ้า Auto ยังชี้ลีกเก่า ให้เลือกเองชั่วคราว
 
 ## ข้อเสนอ: ส่งเข้า Google Sheet ตรง (ยังไม่ได้ทำ — รออนุมัติ)
 

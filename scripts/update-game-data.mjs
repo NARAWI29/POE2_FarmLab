@@ -10,6 +10,8 @@
 //   data/exchange-items.json       Metadata id -> [name, item class] for every exchange-tradable class
 //   data/tablet-mods.generated.json regular Precursor Tablet mods in TABLET_CATALOG format
 //   data/tablet-diff.json          what differs between tablet-catalog.js and the game files
+//   data/tablet-trade-stats.generated.json  catalog template -> official trade2 stat id
+//       (pathofexile.com blocks Vercel's IPs, so this is fetched here, on a home connection)
 //
 // tablet-catalog.js itself is NOT overwritten: uniques and in-game wording need a human check
 // (see README "TODO for 1.0").
@@ -17,6 +19,8 @@ import { writeFile, readFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import vm from 'node:vm';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPOE = 'https://repoe-fork.github.io/poe2/';
@@ -115,13 +119,28 @@ async function main() {
     if (EXCHANGE_CLASSES.has(item.item_class) && item.name) exchangeItems[id] = [item.name, item.item_class];
   }
   const tabletMods = buildTabletMods(mods);
-  const diff = diffTablets(await loadCatalog(), tabletMods);
+  const catalog = await loadCatalog();
+  const diff = diffTablets(catalog, tabletMods);
+  let tradeStats = null;
+  try {
+    const stats = await getJson('https://www.pathofexile.com/api/trade2/data/stats');
+    const explicit = (stats.result || []).find(g => g.id === 'explicit')?.entries.map(e => [e.id, e.text]) || [];
+    const { match } = require('../lib/trade-stats-live.js');
+    const templates = [...new Set([...(catalog.common || []), ...Object.values(catalog.types || {}).flatMap(t => t.mods || [])].map(m => m.template))];
+    const sandbox = { globalThis: {} };
+    vm.runInNewContext(await readFile(path.join(ROOT, 'tablet-trade-stats.js'), 'utf8'), sandbox);
+    const existing = sandbox.globalThis.TABLET_TRADE_STATS?.stats || {};
+    tradeStats = { source: 'GGG trade2 data/stats', stats: match(templates, explicit, existing) };
+  } catch (error) {
+    console.warn('trade2 stats skipped:', error.message);
+  }
 
   const files = {
     'exchange-items.json': { gameVersion: version, source: 'repoe-fork/poe2 base_items', items: exchangeItems },
     'tablet-mods.generated.json': { gameVersion: version, source: 'repoe-fork/poe2 mods (domain=tablet)', ...tabletMods },
     'tablet-diff.json': { gameVersion: version, ...diff },
   };
+  if (tradeStats) files['tablet-trade-stats.generated.json'] = tradeStats;
   const dataDir = path.join(ROOT, 'data');
   await mkdir(dataDir, { recursive: true });
   let stale = false;
