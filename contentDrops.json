@@ -171,12 +171,83 @@
       "scoutCategory": "map"
     }
   ],
-  "uniqueItems": {},
+  "uniqueItems": {
+    "Abyss": [
+      {
+        "name": "Darkness Enthroned",
+        "scoutCategory": "accessory"
+      },
+      {
+        "name": "Grip of Kulemak",
+        "scoutCategory": "accessory"
+      },
+      {
+        "name": "Heart of the Well",
+        "scoutCategory": "jewel"
+      },
+      {
+        "name": "The Unborn Lich",
+        "scoutCategory": "weapon"
+      },
+      {
+        "name": "Undying Hate",
+        "scoutCategory": "jewel"
+      }
+    ]
+  },
   "minimumContentChaos": 10,
-  "extraItems": {},
+  "extraItems": {
+    "Abyss": [
+      {
+        "name": "Kulemak's Invitation",
+        "type": "exchange",
+        "scoutCategory": "fragments"
+      },
+      {
+        "name": "Omen of Abyssal Echoes",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Sovereign",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Liege",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of the Blackblooded",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Putrefaction",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Light",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Sinistral Necromancy",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      },
+      {
+        "name": "Omen of Dextral Necromancy",
+        "type": "exchange",
+        "scoutCategory": "ritual"
+      }
+    ]
+  },
   "contentSources": {
     "Abyss": "https://poe2db.tw/us/Abyss#AbyssItem",
     "default": "https://poe2db.tw/us/"
   },
-  "overrideNote": "Manual overrides on top of data/content-items.generated.json + data/tablet-stats.generated.json (lib/content-data.js). Entries here win by name/type. Only add an item with a source link."
+  "overrideNote": "Manual overrides on top of data/content-items.generated.json + data/tablet-stats.generated.json (lib/content-data.js). Entries here win by name/type and are the fallback when the generated files cannot load. Only add an item with a source link (Abyss lists: https://poe2db.tw/us/Abyss)."
 }

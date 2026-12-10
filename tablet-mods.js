@@ -3,7 +3,7 @@
  const name=t=>types.includes(t)?t:legacyTypes.includes(t)?t:'';
  const cleanTexts=raw=>Object.fromEntries([...types,...legacyTypes].filter(k=>typeof raw?.[k]==='string').map(k=>[k,raw[k].slice(0,12000)]));
  const list=type=>C.types[type]?[...C.types[type].mods,...(C.types[type].unique?[]:C.common)]:[];
- const validBank=bank=>Object.fromEntries(types.map(type=>[type,(Array.isArray(bank?.[type])?bank[type]:[]).slice(0,30).filter((r,i,a)=>r&&list(type).some(m=>m.id===r.id)&&a.findIndex(x=>x?.id===r.id)===i).map(r=>({id:r.id,value:Number.isFinite(Number(r.value))?Number(r.value):0}))]));
+ const canonId=(type,id)=>(list(type).find(m=>m.id===id||m.idAliases?.includes(id))||{}).id||id,validBank=bank=>Object.fromEntries(types.map(type=>[type,(Array.isArray(bank?.[type])?bank[type]:[]).slice(0,30).map(r=>r&&{...r,id:canonId(type,r.id)}).filter((r,i,a)=>r&&list(type).some(m=>m.id===r.id)&&a.findIndex(x=>x?.id===r.id)===i).map(r=>({id:r.id,value:Number.isFinite(Number(r.value))?Number(r.value):0}))]));
  const selected=t=>[...(C.types[t.type]?.unique?C.types[t.type].mods.filter(m=>m.min===null&&!m.variant).map(m=>({...m,value:1})):[]),...(t.affixes?.[t.type]||[]).filter(r=>!C.types[t.type]?.unique||list(t.type).find(m=>m.id===r.id)?.min!==null||list(t.type).find(m=>m.id===r.id)?.variant).flatMap(r=>{const mod=list(t.type).find(m=>m.id===r.id);return mod?[{...mod,value:r.value}]:[]})];
  const canAdd=(t,mod)=>C.types[t.type]?.unique||selected(t).some(m=>m.id===mod.id)||!['Prefix','Suffix'].includes(mod.side)||selected(t).filter(m=>m.side===mod.side).length<2;
  const sentence=m=>m.template.replace('{value}',String(m.value));

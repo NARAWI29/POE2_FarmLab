@@ -208,6 +208,12 @@ async function main() {
 
   let trade = null;
   try { trade = await tradeCategories(); } catch (e) { stale.push('trade categories: ' + e.message); }
+  // Without POE2 Scout / poe.ninja every item would lose scoutCategory / kind and the site would drop them:
+  // keep the previous files untouched instead of writing (and opening a PR with) broken data.
+  if (!trade && Object.keys(prevItems.items || {}).length) {
+    console.warn('STALE: trade categories unavailable, previous content data kept:', stale.join(' ; '));
+    return;
+  }
 
   const result = {}, items = {}, uniqueTablets = [], missingPages = [];
   const add = (content, name, src) => {

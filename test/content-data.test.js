@@ -104,3 +104,27 @@ test('parseP2db reads item and unique cards from poe2db HTML', async () => {
   const u = cards[1].items[0];
   assert.deepEqual([cards[1].header, u.name, u.typeLine, u.implicit.length, u.explicit[0]], ['Abyss Unique', 'Unforeseen Consequences', 'Abyss Tablet', 2, 'Map has 1 additional Abyss']);
 });
+
+test('tablet stats: wording variants count as the same mod; saved generated ids map to the catalog mod', () => {
+  const T = require('../lib/tablet-stats.js');
+  const catalog = { common: [{ id: 'common-9', text: 'Map contains 1 additional Summoning Circles' }], types: { Breach: { mods: [] } }, excluded: [] };
+  const stats = { mods: { prefix: [{ gameId: 'TowerAdditionalStoneCircle', text: 'Map contains an additional Summoning Circle', appliesTo: ['All'] }], suffix: [] },
+    bases: [{ name: 'Breach Tablet', content: 'Breach', uses: 10 }] };
+  assert.equal(T.augment(catalog, stats).added, 0);
+  assert.deepEqual(catalog.common[0].idAliases, ['gen-TowerAdditionalStoneCircle']);
+  assert.equal(catalog.types.Breach.usesPerTablet, 10);
+});
+
+test('real data: augment adds no duplicate of a hand-checked mod', () => {
+  const T = require('../lib/tablet-stats.js');
+  const vm = require('node:vm');
+  const fs = require('node:fs');
+  const ctx = { globalThis: {} }; ctx.globalThis = ctx;
+  vm.runInNewContext(fs.readFileSync(require.resolve('../tablet-catalog.js'), 'utf8'), ctx);
+  const catalog = ctx.TABLET_CATALOG;
+  const before = [...catalog.common, ...Object.values(catalog.types).flatMap(t => t.mods || [])].map(m => T.norm(m.text));
+  T.augment(catalog, tab);
+  const added = [...catalog.common, ...Object.values(catalog.types).flatMap(t => t.mods || [])].filter(m => m.generated);
+  for (const m of added) assert.ok(!before.includes(T.norm(m.text)), 'duplicate: ' + m.text);
+  assert.ok(added.length < 5, 'unexpectedly many generated mods: ' + added.length);
+});
