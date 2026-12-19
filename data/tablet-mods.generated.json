@@ -1,5 +1,5 @@
 {
- "gameVersion": "0.5.5.10",
+ "gameVersion": "1.0.0.5.3",
  "source": "repoe-fork/poe2 mods (domain=tablet)",
  "common": [
   {
@@ -271,10 +271,10 @@
    "scope": "common",
    "gameId": "TowerMapAdditionalModifier",
    "side": "Suffix",
-   "text": "Map has (1—2) additional random Modifiers",
-   "template": "Map has {value} additional random Modifiers",
-   "min": 1,
-   "max": 2,
+   "text": "Map has 1 additional random Modifier",
+   "template": "Map has 1 additional random Modifier",
+   "min": null,
+   "max": null,
    "unit": "",
    "note": ""
   },
@@ -475,10 +475,10 @@
      "scope": "Expedition",
      "gameId": "TowerExpeditionFrozenBosses",
      "side": "Suffix",
-     "text": "Expeditions contain (1—2) Additional Bosses encased in ice in Map",
-     "template": "Expeditions contain {value} Additional Bosses encased in ice in Map",
-     "min": 1,
-     "max": 2,
+     "text": "Expeditions contain 1 Additional Boss encased in ice in Map",
+     "template": "Expeditions contain 1 Additional Boss encased in ice in Map",
+     "min": null,
+     "max": null,
      "unit": "",
      "note": ""
     },
