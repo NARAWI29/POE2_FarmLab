@@ -1,8 +1,9 @@
 {
- "gameVersion": "0.5.5.10",
+ "gameVersion": "1.0.1.2.2",
  "common": {
   "onlyInApp": [
    "Map contains 1 additional Summoning Circles",
+   "Map has {value} additional random Modifiers",
    "Unique Monsters have 1 additional Rare Modifiers"
   ],
   "onlyInGame": [
@@ -12,6 +13,7 @@
    "Map contains an additional Essence",
    "Map is inhabited by 1 additional Rogue Exile",
    "Map contains an additional Summoning Circle",
+   "Map has 1 additional random Modifier",
    "Unique Monsters have 1 additional Rare Modifier"
   ]
  },
@@ -29,8 +31,12 @@
    "onlyInGame": []
   },
   "Expedition": {
-   "onlyInApp": [],
-   "onlyInGame": []
+   "onlyInApp": [
+    "Expeditions contain {value} Additional Bosses encased in ice in Map"
+   ],
+   "onlyInGame": [
+    "Expeditions contain 1 Additional Boss encased in ice in Map"
+   ]
   },
   "Overseer": {
    "onlyInApp": [],
